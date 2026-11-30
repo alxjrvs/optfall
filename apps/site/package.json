@@ -13,9 +13,9 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@tanstack/react-query": "5.108.1",
-    "@tanstack/react-store": "0.11.2",
-    "@tanstack/store": "0.11.2",
+    "@tanstack/react-query": "5.108.4",
+    "@tanstack/react-store": "0.11.4",
+    "@tanstack/store": "0.11.3",
     "optfall-components": "workspace:*",
     "optfall-theme": "workspace:*",
     "react": "catalog:",
