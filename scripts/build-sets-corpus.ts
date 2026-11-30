@@ -31,7 +31,7 @@ import { join } from "node:path";
  * corpus belongs to, and — worse — could omit one that cards do reference, so a
  * printing would resolve to no set at all. One snapshot, one pin.
  */
-const COMMIT = "ec42d952da9c56a6a94855de8f27daeef2d7730f";
+const COMMIT = "fc9942d811f6a35210919e9c58eb237e21e7d054";
 const REPOSITORY = "the-fab-cube/flesh-and-blood-cards";
 const BASE = `https://raw.githubusercontent.com/${REPOSITORY}/${COMMIT}/json/english`;
 

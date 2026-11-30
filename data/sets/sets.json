@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": {
     "repository": "the-fab-cube/flesh-and-blood-cards",
-    "commit": "ec42d952da9c56a6a94855de8f27daeef2d7730f",
+    "commit": "fc9942d811f6a35210919e9c58eb237e21e7d054",
     "files": [
       "set.json",
       "rarity.json",
