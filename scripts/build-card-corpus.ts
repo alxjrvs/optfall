@@ -43,7 +43,7 @@
  *
  * WHY UPSTREAM ORDER IS PRESERVED VERBATIM. Cards arrive sorted by name and
  * printings arrive in upstream's own order, which carries information we would
- * destroy by re-sorting — and re-sorting 5,218 records once would produce a
+ * destroy by re-sorting — and re-sorting 5,316 records once would produce a
  * diff that looks like a total rewrite. Determinism does not require *our*
  * order, only *an* order that is a function of the retrieved bytes, and
  * upstream's is exactly that.
@@ -79,6 +79,7 @@
  *   bun run corpus:cards -- --check          # regenerate and fail on any drift; writes nothing
  *   bun run corpus:cards -- --ref <sha>      # pin to a specific upstream commit
  *   bun run corpus:cards -- --source f.json  # use a local copy (requires --ref)
+ *   bun run corpus:cards -- --ref <pin> --released-from <sha>  # graft released printings — see above
  *   bun run corpus:cards -- --out-dir dir    # write somewhere other than data/cards
  *   bun run corpus:cards -- --allow-warnings
  *
@@ -104,6 +105,41 @@
  *
  * It did: upstream 74f8b5f printed all three as IAR050–IAR052, so `unprinted`
  * is empty today. The mechanism stays for the next printless record.
+ *
+ * RELEASED PRINTINGS FROM A SPOILER BRANCH (`--released-from`). Upstream does
+ * not always land a released product on the branch this corpus pins. On
+ * 2026-11-30 Mastery Pack Assassin had been on shelves since 2026-11-14 while
+ * 98 of its cards existed only on `outbreak` — a branch that also carries the
+ * unreleased Outbreak set, so pinning it outright would publish spoilers as
+ * cards. `build-spoilers.ts` meanwhile counted MPA as released and dropped it,
+ * so the set was on neither page. Jrvs's ruling, the same day: released cards
+ * come from whichever branch carries them, unreleased ones stay spoilers, and
+ * nothing vanishes — it migrates.
+ *
+ * So `--released-from <sha>` names a second upstream commit, one whose history
+ * CONTAINS the pin, and grafts onto the pinned corpus every printing there that
+ *
+ *   1. the pinned commit does not have (by printing `unique_id`), and
+ *   2. is in a set edition that the SAME commit's `set.json` dates on or before
+ *      that commit — the predicate `build-spoilers.ts` uses, inverted, so a
+ *      card is on exactly one of the two pages.
+ *
+ * An undated set edition is never grafted. That is not a claim that it is
+ * unreleased — `FAB` promos have no date and plenty are in the corpus — only
+ * that this script cannot tell, and the pinned branch, not the graft, is where
+ * an undated printing has to come from.
+ *
+ * A card the pin already has keeps the PIN's record, card fields and all, and
+ * gains the grafted printings after its own. A card new to the corpus takes
+ * the newer commit's record with only its grafted printings. Order is the
+ * newer commit's, which is upstream's name order, as the pin's is. Every pinned
+ * card and printing must still exist at the newer commit, or the run throws:
+ * that is how a graft from a branch that does not contain the pin is refused.
+ *
+ * Provenance is the envelope's `released` block — the newer commit, its raw
+ * URLs, the sha-256 of both files and which sets were grafted — or `null` when
+ * nothing was. `source` stays the pin, because that is still where every card
+ * field and every other printing came from.
  */
 
 import { createHash } from "node:crypto";
@@ -119,8 +155,9 @@ import { fileURLToPath } from "node:url";
  * a field that moved.
  *
  * 3: the envelope gained `unprinted` — see the header.
+ * 4: the envelope gained `released` — see the header.
  */
-const SCHEMA_VERSION = 3;
+const SCHEMA_VERSION = 4;
 
 /** Where the committed corpus lives, relative to the repository root. */
 const CORPUS_DIRECTORY = "data/cards";
@@ -135,6 +172,9 @@ const FULL_FILE = "cards.json";
  */
 const UPSTREAM_REPOSITORY = "the-fab-cube/flesh-and-blood-cards";
 const UPSTREAM_PATH = "json/english/card.json";
+
+/** Upstream's set list, read only to date a `--released-from` graft. */
+const UPSTREAM_SET_PATH = "json/english/set.json";
 
 /**
  * The repository root, derived from this file rather than from the cwd, so the
@@ -187,7 +227,7 @@ const DROPPED_PRINTING_FIELDS: Readonly<Record<string, string>> = {
   set_printing_unique_id:
     "an opaque join key into an upstream table this corpus does not ship; (set_id, id, edition) identifies the same grouping in fields we do carry",
   flavor_text_plain:
-    "the same text as flavor_text with the ** emphasis markers removed; differs on 2 of 17,318 printings",
+    "the same text as flavor_text with the ** emphasis markers removed; differs on 2 of 17,735 printings",
 };
 
 /**
@@ -371,7 +411,7 @@ interface CorpusPrinting {
    * it. Both are upstream's, carried verbatim.
    *
    * OPTIONAL BECAUSE UPSTREAM OMITS THE KEYS, rather than publishing them as
-   * `null` or `""`. 1,180 of 17,318 printings have neither, concentrated in
+   * `null` or `""`. 1,435 of 17,735 printings have neither, concentrated in
    * promotional and organised-play sets — WIN, SBL, SBA, SLY, SGB and the
    * armory sets carry none at all. Omitting them here mirrors that exactly, so
    * a reader can tell "upstream published no product" from "we dropped it",
@@ -483,6 +523,26 @@ interface CorpusEnvelope {
    * Not counted in {@link CorpusCounts}, which describes `cards` alone.
    */
   readonly unprinted: readonly UnprintedCard[];
+  /**
+   * Released printings grafted from a newer upstream commit, or `null` when
+   * none were — `--released-from` in the header.
+   */
+  readonly released: ReleasedGraft | null;
+}
+
+/** Provenance of a `--released-from` graft. */
+interface ReleasedGraft {
+  readonly commit: string;
+  readonly committedAt: string;
+  readonly url: string;
+  readonly sha256: string;
+  readonly setsUrl: string;
+  readonly setsSha256: string;
+  /** Distinct `set_id`s of the grafted printings, sorted. */
+  readonly sets: readonly string[];
+  /** Cards new to the corpus, and printings added in all. */
+  readonly cards: number;
+  readonly printings: number;
 }
 
 /** Enough of a withheld card to find it upstream and to tell its pitches apart. */
@@ -708,7 +768,7 @@ function toFace(face: JsonRecord, where: string): DoubleSidedFace {
  * Explicit rather than a pass-through, for the reason
  * `scripts/build-rules-corpus.ts` gives about sections: the committed file's key
  * order is a decision made here, so a change upstream cannot silently reorder
- * 17,318 records and produce a diff that looks like a data change.
+ * 17,735 records and produce a diff that looks like a data change.
  */
 function toCorpusPrinting(printing: JsonRecord, where: string): CorpusPrinting {
   const faces =
@@ -967,8 +1027,64 @@ async function resolveCommit(ref: string | undefined): Promise<UpstreamCommit> {
 }
 
 /** The immutable raw URL for a commit — never `main`, which is not a version. */
-function rawUrl(commit: string): string {
-  return `https://raw.githubusercontent.com/${UPSTREAM_REPOSITORY}/${commit}/${UPSTREAM_PATH}`;
+function rawUrl(commit: string, path: string = UPSTREAM_PATH): string {
+  return `https://raw.githubusercontent.com/${UPSTREAM_REPOSITORY}/${commit}/${path}`;
+}
+
+/** Fetch an immutable raw file, or throw — an error page is not data. */
+async function fetchBytes(url: string): Promise<Uint8Array> {
+  const response = await fetch(url);
+  if (!response.ok) {
+    throw new Error(
+      `Fetching ${url} returned HTTP ${String(response.status)} ${response.statusText}.`,
+    );
+  }
+  return new Uint8Array(await response.arrayBuffer());
+}
+
+function sha256(bytes: Uint8Array): string {
+  return createHash("sha256").update(bytes).digest("hex");
+}
+
+/** Parse a JSON array of objects, naming `what` when it is not one. */
+function jsonRecords(bytes: Uint8Array, what: string): readonly JsonRecord[] {
+  const parsed: unknown = JSON.parse(new TextDecoder().decode(bytes));
+  if (!Array.isArray(parsed)) {
+    throw new Error(`${what} is not a JSON array; it is ${describe(parsed)}.`);
+  }
+  return parsed.map((entry, index) => {
+    if (typeof entry === "object" && entry !== null && !Array.isArray(entry)) {
+      return entry as JsonRecord;
+    }
+    throw new Error(
+      `${what} entry ${String(index)} is ${describe(entry)}, not an object.`,
+    );
+  });
+}
+
+/**
+ * `set_id|edition` for every set edition upstream dates on or before
+ * `committedAt`. An undated edition is absent, so it is never grafted — see
+ * the header.
+ */
+function releasedEditions(
+  sets: readonly JsonRecord[],
+  committedAt: string,
+): ReadonlySet<string> {
+  const cutoff = Date.parse(committedAt);
+  const released = new Set<string>();
+  for (const set of sets) {
+    const where = `set ${String(set["id"] ?? "(no id)")}`;
+    const id = text(set, "id", where);
+    for (const edition of records(set, "printings", where)) {
+      const date = edition["initial_release_date"];
+      if (typeof date !== "string") continue;
+      if (Date.parse(date) <= cutoff) {
+        released.add(`${id}|${text(edition, "edition", where)}`);
+      }
+    }
+  }
+  return released;
 }
 
 /* -------------------------------------------------------------------------- */
@@ -1009,6 +1125,7 @@ const checkOnly = hasFlag("--check");
 const allowWarnings = hasFlag("--allow-warnings");
 const pinnedRef = argumentAfter("--ref");
 const sourcePath = argumentAfter("--source");
+const releasedRef = argumentAfter("--released-from");
 const outDirectory = argumentAfter("--out-dir") ?? join(ROOT, CORPUS_DIRECTORY);
 
 const log: string[] = [];
@@ -1082,7 +1199,7 @@ const converted = upstream.map((card, index) =>
   ),
 );
 
-const cards = converted.filter((card) => card.printings.length > 0);
+const pinnedCards = converted.filter((card) => card.printings.length > 0);
 const unprinted: readonly UnprintedCard[] = converted
   .filter((card) => card.printings.length === 0)
   .map((card) => ({
@@ -1091,8 +1208,107 @@ const unprinted: readonly UnprintedCard[] = converted
     pitch: card.pitch,
   }));
 
+// ---------------------------------------------------------------------------
+// Graft released printings from a newer commit — `--released-from`, header.
+// ---------------------------------------------------------------------------
+
+let cards: readonly CorpusCard[] = pinnedCards;
+let released: ReleasedGraft | null = null;
+const graftWarnings: Warning[] = [];
+
+if (releasedRef !== undefined) {
+  const newer = await resolveCommit(releasedRef);
+  const newerUrl = rawUrl(newer.sha);
+  const setsUrl = rawUrl(newer.sha, UPSTREAM_SET_PATH);
+  const newerBytes = await fetchBytes(newerUrl);
+  const setsBytes = await fetchBytes(setsUrl);
+  const newerUpstream = jsonRecords(newerBytes, newerUrl);
+  const editions = releasedEditions(
+    jsonRecords(setsBytes, setsUrl),
+    newer.committedAt,
+  );
+
+  const pinnedById = new Map(pinnedCards.map((card) => [card.unique_id, card]));
+  const pinnedPrintings = new Set(
+    pinnedCards.flatMap((card) => card.printings.map((p) => p.unique_id)),
+  );
+  const seenCards = new Set<string>();
+  const seenPrintings = new Set<string>();
+  const graftedSets = new Set<string>();
+  let newCards = 0;
+  let addedPrintings = 0;
+  const merged: CorpusCard[] = [];
+
+  newerUpstream.forEach((record, index) => {
+    const card = toCorpusCard(
+      record,
+      `${releasedRef} card ${String(index)} (${String(record["name"] ?? "unnamed")})`,
+    );
+    seenCards.add(card.unique_id);
+    for (const printing of card.printings)
+      seenPrintings.add(printing.unique_id);
+
+    const graft = card.printings.filter(
+      (printing) =>
+        !pinnedPrintings.has(printing.unique_id) &&
+        editions.has(`${printing.set_id}|${printing.edition}`),
+    );
+    for (const printing of graft) graftedSets.add(printing.set_id);
+    addedPrintings += graft.length;
+
+    const pinned = pinnedById.get(card.unique_id);
+    if (pinned !== undefined) {
+      merged.push(
+        graft.length === 0
+          ? pinned
+          : { ...pinned, printings: [...pinned.printings, ...graft] },
+      );
+    } else if (graft.length > 0) {
+      newCards += 1;
+      merged.push({ ...card, printings: graft });
+    }
+  });
+
+  const lostCards = pinnedCards.filter((c) => !seenCards.has(c.unique_id));
+  const lostPrintings = [...pinnedPrintings].filter(
+    (id) => !seenPrintings.has(id),
+  );
+  if (lostCards.length > 0 || lostPrintings.length > 0) {
+    throw new Error(
+      `--released-from ${newer.sha} lacks ${String(lostCards.length)} pinned ` +
+        `card(s) and ${String(lostPrintings.length)} pinned printing(s), so it ` +
+        "does not contain the pin. Graft only from a branch that has merged it.",
+    );
+  }
+
+  graftWarnings.push(...unknownFields(newerUpstream));
+  cards = merged;
+  released = {
+    commit: newer.sha,
+    committedAt: newer.committedAt,
+    url: newerUrl,
+    sha256: sha256(newerBytes),
+    setsUrl,
+    setsSha256: sha256(setsBytes),
+    sets: [...graftedSets].sort(),
+    cards: newCards,
+    printings: addedPrintings,
+  };
+  log.push(
+    `released  ${newer.sha} (${newer.committedAt}): grafted ${String(addedPrintings)} ` +
+      `printings, ${String(newCards)} new cards, sets ${released.sets.join(" ")}`,
+  );
+}
+
 const counts = countCorpus(cards);
-const warnings = [...unknownFields(upstream), ...duplicateIds(converted)];
+const warnings = [
+  ...unknownFields(upstream),
+  ...graftWarnings,
+  ...duplicateIds([
+    ...cards,
+    ...converted.filter((card) => card.printings.length === 0),
+  ]),
+];
 
 log.push(
   `upstream  ${UPSTREAM_REPOSITORY} ${UPSTREAM_PATH}`,
@@ -1144,6 +1360,7 @@ if (warnings.length > 0 && !allowWarnings) {
     legalityFlags: [...SEARCH_FLAG_FIELDS],
     counts,
     unprinted,
+    released,
   };
 
   const outputs: readonly { readonly path: string; readonly body: string }[] = [

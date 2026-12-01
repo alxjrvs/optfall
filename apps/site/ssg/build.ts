@@ -535,7 +535,7 @@ async function main(): Promise<void> {
       /*
        * A PAGE IS IN THE SITEMAP WHEN IT IS ITS OWN CANONICAL, and the test is
        * the tag the page actually emitted rather than anything this file
-       * recomputes. 11,882 of these routes are alternate printings that
+       * recomputes. 12,099 of these routes are alternate printings that
        * canonical to their card's default printing; listing them would
        * contradict, in the sitemap, the thing the `<head>` just said.
        */

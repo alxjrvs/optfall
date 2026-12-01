@@ -4,29 +4,59 @@
   "sources": [
     {
       "branch": "outbreak",
-      "commit": "fa8e6bd71d7f9a789aadf082920ea4760bd08ced",
-      "committedAt": "2026-11-05T04:43:15Z"
+      "commit": "f30ed316a87721f16cdbf6c4dda539290d362f2d",
+      "committedAt": "2026-11-30T05:00:55Z"
     },
     {
       "branch": "usurp-the-shadow-throne",
-      "commit": "ec42d952da9c56a6a94855de8f27daeef2d7730f",
-      "committedAt": "2026-11-05T03:18:31Z"
+      "commit": "3568a0c3d694c78b27672e9692923d29e3fb5f7e",
+      "committedAt": "2026-11-30T05:00:47Z"
     }
   ],
   "rights": "Card names and card text are the property of Legend Story Studios. Optfall is in no way affiliated with Legend Story Studios. This dataset displays that content under LSS's third-party application policy and does not relicense it. Only Optfall's structural work over the dataset — the selection, the upstream pins and this envelope — is openly licensed. The upstream compilation is https://github.com/the-fab-cube/flesh-and-blood-cards, which publishes no licence of its own.",
   "counts": {
-    "cards": 143,
-    "sets": 5
+    "cards": 102,
+    "sets": 12
   },
   "sets": [
     {
-      "id": "MPA",
-      "name": "Mastery Pack Assassin",
-      "released": "2026-11-14"
-    },
-    {
       "id": "AMG",
       "name": "Armory Deck - Min, Genius",
+      "released": null
+    },
+    {
+      "id": "FAB",
+      "name": "Promos",
+      "released": null
+    },
+    {
+      "id": "GEM",
+      "name": "GEM Pack Promos",
+      "released": null
+    },
+    {
+      "id": "HER",
+      "name": "Hero Card Promos",
+      "released": null
+    },
+    {
+      "id": "JDG",
+      "name": "Judge Unique Promos",
+      "released": null
+    },
+    {
+      "id": "LGS",
+      "name": "Local Game Store Promos",
+      "released": null
+    },
+    {
+      "id": "LSS",
+      "name": "LSS Promos",
+      "released": null
+    },
+    {
+      "id": "MPB",
+      "name": "Mastery Pack Brute",
       "released": null
     },
     {
@@ -42,6 +72,11 @@
     {
       "id": "SLV",
       "name": "Silver Age - Mortimer, Living Virus",
+      "released": null
+    },
+    {
+      "id": "SPW",
+      "name": "Smash Palace - Chorus of Steel",
       "released": null
     }
   ],
@@ -142,6 +177,89 @@
       ]
     },
     {
+      "unique_id": "hPwGkNDbtGDFQ8p6GTbWM",
+      "name": "Brainwave Reformer",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "2",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Chaos Mechanologist Equipment - Head",
+      "functional_text": "**Instant** - Destroy this: Flip your hero.\n\n**Temper**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Chaos",
+        "Mechanologist",
+        "Equipment",
+        "Head"
+      ],
+      "printings": [
+        {
+          "id": "AMG003",
+          "set_id": "AMG",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/AMG003-RF.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "FFkMR7qppMKkHnG8z6DNK",
+      "name": "Syncopated Heart Pump",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "0",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Chaos Mechanologist Equipment - Chest",
+      "functional_text": "**Instant** - {t}: Until end of turn, whenever 1 or more cards are banished from an opponent's deck, gain {r}. At the beginning of the end phase, destroy this.\n\n**Arcane Barrier 1**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Chaos",
+        "Mechanologist",
+        "Equipment",
+        "Chest"
+      ],
+      "printings": [
+        {
+          "id": "AMG004",
+          "set_id": "AMG",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/AMG004-RF.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "gmBHHCGFhQcCcpJnFHGnW",
+      "name": "Quickdigit Assemblers",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "1",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Mechanologist Equipment - Arms",
+      "functional_text": "When this defends, you may put an item with cost 0 from your hand into the arena. If you do, this gets +1{d}.\n\n**Blade Break**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Mechanologist",
+        "Equipment",
+        "Arms"
+      ],
+      "printings": [
+        {
+          "id": "AMG005",
+          "set_id": "AMG",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/AMG005-RF.webp"
+        }
+      ]
+    },
+    {
       "unique_id": "JzkpPjgLfhPC8nqkwLFch",
       "name": "Madness Spiral",
       "pitch": "3",
@@ -196,2631 +314,6 @@
       ]
     },
     {
-      "unique_id": "DDf7pH8DcRCBKMjWkmtGg",
-      "name": "Phial of Calamity",
-      "pitch": "",
-      "cost": "",
-      "power": "",
-      "defense": "",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Equipment - Off-Hand",
-      "functional_text": "While this is in your graveyard, at the start of your turn, you may destroy 2 Silver you control. If you do, equip this.\n\n**Attack Reaction** - {r}, destroy this: Until end of turn, target dagger gets \"When this hits a hero, create a Frailty, Inertia, or Bloodrot Pox token under their control.\"",
-      "added": "2026-10-29T04:39:57Z",
-      "types": [
-        "Assassin",
-        "Equipment",
-        "Off-Hand"
-      ],
-      "printings": [
-        {
-          "id": "MPA006",
-          "set_id": "MPA",
-          "rarity": "L",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA006-RF.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "RTwrbfJKLNbRqzLJwLJwk",
-      "name": "Cadaver Handlers",
-      "pitch": "",
-      "cost": "",
-      "power": "",
-      "defense": "1",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Equipment - Arms",
-      "functional_text": "While this is in your graveyard, at the start of your turn, you may destroy 2 Silver you control. If you do, equip this.\n\n**Attack Reaction** - Destroy this: Cards defending target Assassin attack get -1{d} this chain link. Activate this only if the defending hero is infected.\n\n**Battleworn**",
-      "added": "2026-10-29T04:39:57Z",
-      "types": [
-        "Assassin",
-        "Equipment",
-        "Arms"
-      ],
-      "printings": [
-        {
-          "id": "MPA007",
-          "set_id": "MPA",
-          "rarity": "L",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA007-RF.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "n8rRMB8CgDjGqzQHW8WGw",
-      "name": "Mask of One Million Eyes",
-      "pitch": "",
-      "cost": "",
-      "power": "",
-      "defense": "0",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Equipment - Head",
-      "functional_text": "While this is in your graveyard, at the start of your turn, you may destroy 2 Silver you control. If you do, equip this.\n\n**Attack Reaction** - Destroy this: Draw a card, then put a card from your hand on the bottom of your deck.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Equipment",
-        "Head"
-      ],
-      "printings": [
-        {
-          "id": "MPA009",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA009.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "JTDcPmHQhdNMQCkGQwzW7",
-      "name": "Scouting Cloak",
-      "pitch": "",
-      "cost": "",
-      "power": "",
-      "defense": "0",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Equipment - Chest",
-      "functional_text": "While this is in your graveyard, at the start of your turn, you may destroy 2 Silver you control. If you do, equip this.\n\n**Attack Reaction** - Destroy this: Until end of turn, whenever you complete a contract, gain 1{h}.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Equipment",
-        "Chest"
-      ],
-      "printings": [
-        {
-          "id": "MPA010",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA010.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "qcLGHzDBbRWRCLR8cTmdp",
-      "name": "Plaguewarden's Wraps",
-      "pitch": "",
-      "cost": "",
-      "power": "",
-      "defense": "0",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Equipment - Arms",
-      "functional_text": "While this is in your graveyard, at the start of your turn, you may destroy 2 Silver you control. If you do, equip this.\n\n**Attack Reaction** - Destroy this: Target Assassin attack action card gets \"When this hits a hero, give them a disease you control.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Equipment",
-        "Arms"
-      ],
-      "printings": [
-        {
-          "id": "MPA011",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA011.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "mLnCrrw6qrF8WH8ffQhGq",
-      "name": "Step Overs",
-      "pitch": "",
-      "cost": "",
-      "power": "",
-      "defense": "0",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Equipment - Legs",
-      "functional_text": "While this is in your graveyard, at the start of your turn, you may destroy 2 Silver you control. If you do, equip this.\n\n**Attack Reaction** - Destroy this: Target Assassin attack action card gets **go again**. Activate this only if the defending hero has played a defense reaction this chain link.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Equipment",
-        "Legs"
-      ],
-      "printings": [
-        {
-          "id": "MPA012",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA012.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "PhwT9zWcPPDrhbdNmwTjN",
-      "name": "Bounty Brim",
-      "pitch": "",
-      "cost": "",
-      "power": "",
-      "defense": "1",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Equipment - Head",
-      "functional_text": "**Action** - Destroy this: Until end of turn, whenever you complete a contract, create a Silver token. Activate this only if you are Arakni. **Go again**\n\n**Blade Break**",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Equipment",
-        "Head"
-      ],
-      "printings": [
-        {
-          "id": "MPA013",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA013.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "rLTdrcJ9nMD7FzNBKDr8L",
-      "name": "Stimtek Vest",
-      "pitch": "",
-      "cost": "",
-      "power": "",
-      "defense": "1",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Equipment - Chest",
-      "functional_text": "When you complete a contract, if you are Uzuri, you may destroy this. If you do, gain {r}{r}.\n\n**Blade Break**",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Equipment",
-        "Chest"
-      ],
-      "printings": [
-        {
-          "id": "MPA014",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA014.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "KPgNCGMNmRMnTtjBbd6qR",
-      "name": "Wristcuff Injectors",
-      "pitch": "",
-      "cost": "",
-      "power": "",
-      "defense": "1",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Equipment - Arms",
-      "functional_text": "**Action** - Destroy this: The next Assassin attack action card you play this turn gets \"When this hits a hero, create a Frailty, Inertia, or Bloodrot Pox token under their control.\" Activate this only if you are Mortimer. **Go again**\n\n**Blade Break**",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Equipment",
-        "Arms"
-      ],
-      "printings": [
-        {
-          "id": "MPA015",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA015.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "9RHwKNM7gNJKPHmbpT7Jh",
-      "name": "Murder Sprees",
-      "pitch": "",
-      "cost": "",
-      "power": "",
-      "defense": "1",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Equipment - Legs",
-      "functional_text": "**Action** - Destroy this: The next time you complete a contract this turn, gain an action point. **Go again**\n\n**Blade Break**",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Equipment",
-        "Legs"
-      ],
-      "printings": [
-        {
-          "id": "MPA016",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA016.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "qtNmMctTJkpz77KTtzg7c",
-      "name": "Bribe the Guards",
-      "pitch": "3",
-      "cost": "0",
-      "power": "1",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Stealth**\n\n**Instant** - Destroy a Silver you control: Target card defending this gets -1{d} this combat chain.",
-      "added": "2026-10-29T04:39:57Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA017",
-          "set_id": "MPA",
-          "rarity": "M",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA017.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "bPGqKpHKddzgz8R6fQtgg",
-      "name": "Concoct Agony",
-      "pitch": "2",
-      "cost": "0",
-      "power": "2",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Stealth**\n\nIf you've played or activated 3 or more attack reactions this chain link, this gets +3{p} and \"When this hits a hero, banish all cards in their arsenal.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA018",
-          "set_id": "MPA",
-          "rarity": "M",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA018.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "RhhmTzwBtgFHjLjgKTfNh",
-      "name": "Continued Coercion",
-      "pitch": "2",
-      "cost": "0",
-      "power": "2",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Stealth**\n\nWhen this leaves the combat chain, attacks get **go again** this chain link.",
-      "added": "2026-10-29T04:39:57Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA019",
-          "set_id": "MPA",
-          "rarity": "M",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA019.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "N7cmt79CtPd8dJmwDdpFC",
-      "name": "Demoralize the Dracai",
-      "pitch": "1",
-      "cost": "1",
-      "power": "5",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Contract** - You are contracted to banish opponents' red cards. Whenever you complete this contract, create a Silver token.\n\nWhenever an attack action card you control hits a hero, banish the top card of their deck.",
-      "added": "2026-10-29T04:39:57Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA020",
-          "set_id": "MPA",
-          "rarity": "M",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA020.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "KDhJbWGDwmtzDCJFdb9h8",
-      "name": "Flip the Script",
-      "pitch": "3",
-      "cost": "0",
-      "power": "1",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Stealth**\n\nWhen this leaves the combat chain, attacks get +1{p} this chain link.",
-      "added": "2026-10-29T04:39:57Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA021",
-          "set_id": "MPA",
-          "rarity": "M",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA021.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "TTptwBRrQkqLFPHBFPgKR",
-      "name": "Painful Choice",
-      "pitch": "1",
-      "cost": "0",
-      "power": "3",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Stealth**\n\nWhen this attacks, you may put a card from your hand on the bottom of your deck. If you do, this gets +4{p} unless the defending hero chooses a card in their hand. Banish the chosen card.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA023",
-          "set_id": "MPA",
-          "rarity": "M",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA023.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "m8NphHNdMKLqWNKqBrrjd",
-      "name": "Sick Intent",
-      "pitch": "1",
-      "cost": "2",
-      "power": "6",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Contract** - You are contracted to create disease tokens under opponents' control. Whenever you complete this contract, create a Silver token.\n\nWhen this hits a hero, create a Frailty, Inertia, or Bloodrot Pox token under their control.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA027",
-          "set_id": "MPA",
-          "rarity": "M",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA027.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "z7TC669FKtwFw8DCJTkLJ",
-      "name": "Spike Slasher",
-      "pitch": "1",
-      "cost": "0",
-      "power": "3",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Stealth**\n\nWhen this attacks, attack reaction cards cost {r} less to play this chain link.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA028",
-          "set_id": "MPA",
-          "rarity": "M",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA028.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "LNDpF7dJmJ9CzczmmnQqp",
-      "name": "Tailored Targeting",
-      "pitch": "1",
-      "cost": "0",
-      "power": "4",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "When this attacks, name a card.\n\n**Contract** - You are contracted to banish opponents' cards with the chosen name. Whenever you complete this contract, create a Silver token.\n\nWhenever you hit an opposing hero this chain link, banish the top card of their deck. If it's the named card, repeat this process",
-      "added": "2026-10-29T04:39:57Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA029",
-          "set_id": "MPA",
-          "rarity": "M",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA029.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "ftktTbdr99DhPBFp9KBFt",
-      "name": "Expense Not Spared",
-      "pitch": "2",
-      "cost": "0",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Attack Reaction",
-      "functional_text": "As an additional cost to play this, destroy 2 Silver you control.\n\nTarget Assassin attack action card gets +5{p}.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Attack Reaction"
-      ],
-      "printings": [
-        {
-          "id": "MPA030",
-          "set_id": "MPA",
-          "rarity": "M",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA030.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "7b6TTWCnh7FcBqwHhj6fN",
-      "name": "Outbreak",
-      "pitch": "3",
-      "cost": "3",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Attack Reaction",
-      "functional_text": "Target Assassin attack action card gets +3{p} and \"When this hits a hero, create a Frailty, Inertia, and Bloodrot Pox token under their control.\"",
-      "added": "2026-10-29T04:39:57Z",
-      "types": [
-        "Assassin",
-        "Attack Reaction"
-      ],
-      "printings": [
-        {
-          "id": "MPA031",
-          "set_id": "MPA",
-          "rarity": "M",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA031.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "qTHBzPmndHhttPtrTTt8q",
-      "name": "Prolonged Illness",
-      "pitch": "3",
-      "cost": "0",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Instant",
-      "functional_text": "Until end of turn, whenever a disease token is destroyed, if it's the first disease token with that name that's been destroyed this turn, create a token copy of it under the same hero's control.",
-      "added": "2026-10-29T04:39:57Z",
-      "types": [
-        "Assassin",
-        "Instant"
-      ],
-      "printings": [
-        {
-          "id": "MPA032",
-          "set_id": "MPA",
-          "rarity": "M",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA032.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "Jcmb86nNQDLLdFQ9kf66M",
-      "name": "Decapitate the Disloyal",
-      "pitch": "1",
-      "cost": "2",
-      "power": "6",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Contract** - You are contracted to banish opponents' cards with no class or talent. Whenever you complete this contract, create a Silver token.\n\nWhen this hits a hero, banish the top card of their deck.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA033",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA033.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "jCKHWtcWCjfBg8KhfpFN8",
-      "name": "Decapitate the Disloyal",
-      "pitch": "2",
-      "cost": "2",
-      "power": "5",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Contract** - You are contracted to banish opponents' cards with no class or talent. Whenever you complete this contract, create a Silver token.\n\nWhen this hits a hero, banish the top card of their deck.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA034",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA034.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "7DnBfJPWBJgqdL8HGFhfp",
-      "name": "Decapitate the Disloyal",
-      "pitch": "3",
-      "cost": "2",
-      "power": "4",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Contract** - You are contracted to banish opponents' cards with no class or talent. Whenever you complete this contract, create a Silver token.\n\nWhen this hits a hero, banish the top card of their deck.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA035",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA035.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "jJdwCQBmCFF7cpBHGK7CN",
-      "name": "Feverish Strike",
-      "pitch": "1",
-      "cost": "2",
-      "power": "6",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "If you are infected, this gets +1{p}.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA036",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA036.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "fHqHqfb6RNkPdhLGgWNmq",
-      "name": "Feverish Strike",
-      "pitch": "2",
-      "cost": "2",
-      "power": "5",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "If you are infected, this gets +1{p}.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA037",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA037.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "rfWMNbRC8HRdFbbkHwfWn",
-      "name": "Feverish Strike",
-      "pitch": "3",
-      "cost": "2",
-      "power": "4",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "If you are infected, this gets +1{p}.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA038",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA038.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "hNQdz8HcfQmc6hNm6rHLP",
-      "name": "Kill Confirmed",
-      "pitch": "1",
-      "cost": "2",
-      "power": "6",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "When this attacks, name a card, then the defending hero reveals the top card of their deck. If it's the named card, banish it and create a Silver token.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA039",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA039.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "m6nJLwwWQCrFdNFFHGrjd",
-      "name": "Lab Rat",
-      "pitch": "1",
-      "cost": "2",
-      "power": "6",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "If the defending hero is infected, this gets +1{p}.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA040",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA040.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "jWFrR9LN8bBDhGmjWRngh",
-      "name": "Lab Rat",
-      "pitch": "2",
-      "cost": "2",
-      "power": "5",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "If the defending hero is infected, this gets +1{p}.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA041",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA041.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "QJCqzGppncLcbmNCCRGTn",
-      "name": "Lab Rat",
-      "pitch": "3",
-      "cost": "2",
-      "power": "4",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "If the defending hero is infected, this gets +1{p}.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA042",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA042.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "rrKnnhk8c8WWCkHhbCpQR",
-      "name": "Sneaking Exhaustion",
-      "pitch": "1",
-      "cost": "2",
-      "power": "6",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "If you've played or activated an attack reaction this chain link, this gets \"When this hits a hero, create an Inertia token under their control.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA043",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA043.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "NRPBTRJBqHD6JhmMCcwCB",
-      "name": "Sneaking Weakness",
-      "pitch": "1",
-      "cost": "2",
-      "power": "6",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "If you've played or activated an attack reaction this chain link, this gets \"When this hits a hero, create a Frailty token under their control.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA045",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA045.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "DdNjQrFHj8wRDGDbPwjGg",
-      "name": "The Spider's Cut",
-      "pitch": "1",
-      "cost": "1",
-      "power": "6",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "As an additional cost to play this, destroy a Silver you control.\n\nWhen this hits a hero, create 2 Silver tokens.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA046",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA046.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "8CmnzqQjzMzTW7nnHT9HF",
-      "name": "The Spider's Cut",
-      "pitch": "2",
-      "cost": "1",
-      "power": "5",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "As an additional cost to play this, destroy a Silver you control.\n\nWhen this hits a hero, create 2 Silver tokens.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA047",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA047.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "zdnphTc7m8kP8jQbPMGJ6",
-      "name": "The Spider's Cut",
-      "pitch": "3",
-      "cost": "1",
-      "power": "4",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "As an additional cost to play this, destroy a Silver you control.\n\nWhen this hits a hero, create 2 Silver tokens.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA048",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA048.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "FwWGm7jhG6fqmjjTcCpCb",
-      "name": "Wound Excavation",
-      "pitch": "1",
-      "cost": "1",
-      "power": "5",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "If you've hit with a dagger this combat chain, this gets \"When this hits a hero, they lose 1{h}.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA049",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA049.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "NrbNNmJkKCd7cjtWnHTRH",
-      "name": "Wound Excision",
-      "pitch": "1",
-      "cost": "1",
-      "power": "5",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "If you've hit with a dagger this combat chain, this gets \"When this hits a hero, banish the top 2 cards of their deck.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA050",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA050.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "zCbNCnkfKfkLJGNFDwrrh",
-      "name": "Act on Intel: Haunts",
-      "pitch": "3",
-      "cost": "1",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Attack Reaction",
-      "functional_text": "Target Assassin attack action card with contract gets +1{p} and \"When this hits a hero, banish the top card of their deck.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Attack Reaction"
-      ],
-      "printings": [
-        {
-          "id": "MPA052",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA052.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "kdnRC8zRgzDw9wrWMLBRt",
-      "name": "Act on Intel: Plans",
-      "pitch": "2",
-      "cost": "1",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Attack Reaction",
-      "functional_text": "Target Assassin attack action card with contract gets +1{p} and \"When this hits a hero, they choose a card in their arsenal. Banish it.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Attack Reaction"
-      ],
-      "printings": [
-        {
-          "id": "MPA053",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA053.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "cCb7DWttp9KKjc6trfcN7",
-      "name": "Pinpoint Elimination",
-      "pitch": "3",
-      "cost": "0",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Attack Reaction",
-      "functional_text": "Name a card, then the defending hero reveals the top card of their deck. If it's the named card, banish it and create a Silver token.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Attack Reaction"
-      ],
-      "printings": [
-        {
-          "id": "MPA055",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA055.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "NpKJgggHggBkccChWmpwB",
-      "name": "Sickening Exhaustion",
-      "pitch": "3",
-      "cost": "1",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Attack Reaction",
-      "functional_text": "If the defending hero is infected, put all cards in their arsenal on the bottom of their deck.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Attack Reaction"
-      ],
-      "printings": [
-        {
-          "id": "MPA057",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA057.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "BRcqTQNp7BMmtRbKQNRBc",
-      "name": "Sickening Rot",
-      "pitch": "3",
-      "cost": "1",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Attack Reaction",
-      "functional_text": "If the defending hero is infected, deal 2 damage to them unless they pay {r}{r}{r}.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Attack Reaction"
-      ],
-      "printings": [
-        {
-          "id": "MPA058",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA058.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "gMbJFKpC9wqdhkb6kWj76",
-      "name": "Sickening Weakness",
-      "pitch": "3",
-      "cost": "1",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Attack Reaction",
-      "functional_text": "If the defending hero is infected, defending cards get -1{d} this chain link.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Attack Reaction"
-      ],
-      "printings": [
-        {
-          "id": "MPA059",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA059.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "BM8tHBGjfgkDpfc9bFHNz",
-      "name": "Viral Accelerant",
-      "pitch": "3",
-      "cost": "0",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Attack Reaction",
-      "functional_text": "For each disease token you control with a different name, create a token copy of it under the defending hero's control.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Attack Reaction"
-      ],
-      "printings": [
-        {
-          "id": "MPA063",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA063.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "JzzFCczWQz6kngzHrpHPK",
-      "name": "Just My Type",
-      "pitch": "1",
-      "cost": "0",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Defense Reaction",
-      "functional_text": "When this defends, name a card, then the attacking hero reveals the top card of their deck. If it's the named card, banish it and create a Silver token.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Defense Reaction"
-      ],
-      "printings": [
-        {
-          "id": "MPA064",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA064.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "m8KqPpHKdJRWgL8kFjJtc",
-      "name": "Patron's Lockbox: Carriers",
-      "pitch": "3",
-      "cost": "0",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Item",
-      "functional_text": "**Go again**\n\nWhen you complete a contract, destroy this. If you do, create a Frailty, Inertia, or Bloodrot Pox token under an opposing hero's control.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Item"
-      ],
-      "printings": [
-        {
-          "id": "MPA065",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA065.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "R7NfRbJ79J7GrHD7QFfHn",
-      "name": "Patron's Lockbox: Serums",
-      "pitch": "3",
-      "cost": "0",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Item",
-      "functional_text": "**Go again**\n\nWhen you complete a contract, destroy this. If you do, gain 1 action point.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Item"
-      ],
-      "printings": [
-        {
-          "id": "MPA066",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA066.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "NC7dczrLWQRQNPwNHWknB",
-      "name": "Patron's Lockbox: Valuables",
-      "pitch": "3",
-      "cost": "0",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Item",
-      "functional_text": "**Go again**\n\nWhen you complete a contract, destroy this. If you do, create 2 Silver tokens.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Item"
-      ],
-      "printings": [
-        {
-          "id": "MPA067",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA067.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "gpQMkm9FbjdFDQLb7hk8f",
-      "name": "Funded Research",
-      "pitch": "3",
-      "cost": "0",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action",
-      "functional_text": "If you've completed a contract this turn, create a Frailty, Inertia, and Bloodrot Pox token under each opposing hero's control.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action"
-      ],
-      "printings": [
-        {
-          "id": "MPA068",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA068.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "7zCCkPqW7L9tFNpC9JPk7",
-      "name": "Emergency Services",
-      "pitch": "3",
-      "cost": "0",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Instant",
-      "functional_text": "**Cure** any number of diseases with different names an opponent controls.\n\nCreate twice that many Silver tokens.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Instant"
-      ],
-      "printings": [
-        {
-          "id": "MPA069",
-          "set_id": "MPA",
-          "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA069.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "nzqMFbW76CKdbgjRPLpkK",
-      "name": "Break Down the Bloodline",
-      "pitch": "1",
-      "cost": "2",
-      "power": "6",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Contract** - If you are Arakni, you are contracted to banish opponents' Assassin cards. Whenever you complete this contract, create a Silver token.\n\nIf you are Arakni, this gets \"When this hits a hero, banish the top card of their deck.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA070",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA070.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "GHKfTkRGFwcGFzC6wRmjt",
-      "name": "Break Down the Bloodline",
-      "pitch": "2",
-      "cost": "2",
-      "power": "5",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Contract** - If you are Arakni, you are contracted to banish opponents' Assassin cards. Whenever you complete this contract, create a Silver token.\n\nIf you are Arakni, this gets \"When this hits a hero, banish the top card of their deck.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA071",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA071.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "fpRMWTfkhFpPJRggdRGJC",
-      "name": "Break Down the Bloodline",
-      "pitch": "3",
-      "cost": "2",
-      "power": "4",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Contract** - If you are Arakni, you are contracted to banish opponents' Assassin cards. Whenever you complete this contract, create a Silver token.\n\nIf you are Arakni, this gets \"When this hits a hero, banish the top card of their deck.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA072",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA072.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "8GcGc9TLRTBmKWzcbmWDR",
-      "name": "Desperate Drive",
-      "pitch": "1",
-      "cost": "0",
-      "power": "3",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Stealth**\n\nIf you are infected, this gets **go again**.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA073",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA073.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "zwtHgF7CKMfgTc6pJqMgq",
-      "name": "Desperate Drive",
-      "pitch": "2",
-      "cost": "0",
-      "power": "2",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Stealth**\n\nIf you are infected, this gets **go again**.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA074",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA074.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "MJnRTpDfqwtGtWmGKdnWb",
-      "name": "Desperate Drive",
-      "pitch": "3",
-      "cost": "0",
-      "power": "1",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Stealth**\n\nIf you are infected, this gets **go again**.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA075",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA075.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "9TggKdqjNQD7cMpjkQm9M",
-      "name": "Escaped Subject",
-      "pitch": "2",
-      "cost": "0",
-      "power": "3",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "If the defending hero is infected, this gets **go again**.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA077",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA077.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "6GtcjnJBfNJLpfMKHmdBK",
-      "name": "Escaped Subject",
-      "pitch": "3",
-      "cost": "0",
-      "power": "2",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "If the defending hero is infected, this gets **go again**.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA078",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA078.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "PW6MGmmrzNkjMTt9tBdDr",
-      "name": "Eviscerate the Enervated",
-      "pitch": "2",
-      "cost": "1",
-      "power": "4",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Contract** - You are contracted to banish infected opponents' cards. Whenever you complete this contract, create a Silver token.\n\nWhen this hits a hero, banish the top card of their deck.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA080",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA080.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "zTMRgNpTQWFBrgd77LtWK",
-      "name": "Eviscerate the Enervated",
-      "pitch": "3",
-      "cost": "1",
-      "power": "3",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Contract** - You are contracted to banish infected opponents' cards. Whenever you complete this contract, create a Silver token.\n\nWhen this hits a hero, banish the top card of their deck.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA081",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA081.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "N789qhwnHPwzRDw6hMNMf",
-      "name": "In the Hot Zone",
-      "pitch": "1",
-      "cost": "1",
-      "power": "6",
-      "defense": "2",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "When this attacks, create a Bloodrot Pox token under your control.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA082",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA082.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "Cnn7cJPJMh9bh8wKbdNB8",
-      "name": "In the Hot Zone",
-      "pitch": "2",
-      "cost": "1",
-      "power": "5",
-      "defense": "2",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "When this attacks, create a Bloodrot Pox token under your control.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA083",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA083.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "HGMgBPgCjQcK86wQwhqHw",
-      "name": "In the Hot Zone",
-      "pitch": "3",
-      "cost": "1",
-      "power": "4",
-      "defense": "2",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "When this attacks, create a Bloodrot Pox token under your control.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA084",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA084.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "qCjCqBkpzfCpfhhb8Rw8T",
-      "name": "Professional Rivalry",
-      "pitch": "3",
-      "cost": "0",
-      "power": "1",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Stealth**\n\n**Contract** - You are contracted to hit an Assassin hero. Whenever you complete this contract, create a Silver token.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA089",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA089.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "CHznnhPbWNQtKL97qB6DW",
-      "name": "Repeat Reconnaissance",
-      "pitch": "1",
-      "cost": "0",
-      "power": "3",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Stealth**\n\nIf you are Uzuri, this gets \"When this is defended by 2 or more cards, you may put an attack action card with cost 2 from your graveyard on the bottom of your deck.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA090",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA090.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "tBM6QRCpgQf66TWTDrKdq",
-      "name": "Repeat Reconnaissance",
-      "pitch": "2",
-      "cost": "0",
-      "power": "2",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Stealth**\n\nIf you are Uzuri, this gets \"When this is defended by 2 or more cards, you may put an attack action card with cost 2 from your graveyard on the bottom of your deck.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA091",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA091.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "jbQhgWrJB97QdmMWcGMCd",
-      "name": "Repeat Reconnaissance",
-      "pitch": "3",
-      "cost": "0",
-      "power": "1",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Stealth**\n\nIf you are Uzuri, this gets \"When this is defended by 2 or more cards, you may put an attack action card with cost 2 from your graveyard on the bottom of your deck.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA092",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA092.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "NHjMGfbhT6WnbGWqpnfwN",
-      "name": "Slice the Sickly",
-      "pitch": "1",
-      "cost": "0",
-      "power": "4",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Contract** - You are contracted to banish infected opponents' cards. Whenever you complete this contract, create a Silver token.\n\nWhen this hits a hero, banish the top card of their deck.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA096",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA096.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "kkC9NGDWFJQmPPhdctFWD",
-      "name": "Slice the Sickly",
-      "pitch": "2",
-      "cost": "0",
-      "power": "3",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Contract** - You are contracted to banish infected opponents' cards. Whenever you complete this contract, create a Silver token.\n\nWhen this hits a hero, banish the top card of their deck.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA097",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA097.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "9c6NwTQ9HmnTrhgnwHqJK",
-      "name": "Slice the Sickly",
-      "pitch": "3",
-      "cost": "0",
-      "power": "2",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Contract** - You are contracted to banish infected opponents' cards. Whenever you complete this contract, create a Silver token.\n\nWhen this hits a hero, banish the top card of their deck.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA098",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA098.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "hNRPcbDBKD9bfdLMF76Gt",
-      "name": "Spawn Bloodrot",
-      "pitch": "1",
-      "cost": "1",
-      "power": "5",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "When this hits an Assassin hero, create a Bloodrot Pox token under their control.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA100",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA100.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "zpWcH7zzcmH6wdtJcnc8C",
-      "name": "Spawn Frailty",
-      "pitch": "1",
-      "cost": "1",
-      "power": "5",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "When this hits an Assassin hero, create a Frailty token under their control.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA101",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA101.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "dG6w6QqgLmpPFMmdcfWRF",
-      "name": "Spawn Inertia",
-      "pitch": "1",
-      "cost": "1",
-      "power": "5",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "When this hits an Assassin hero, create an Inertia token under their control.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA102",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA102.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "JHkwcqCRfbH9bgjr76zhn",
-      "name": "Triple Blind",
-      "pitch": "1",
-      "cost": "1",
-      "power": "5",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "If you are Mortimer, this gets \"When this hits a hero, they choose Frailty, Inertia, or Bloodrot Pox. Create that token under their control.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA103",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA103.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "bWG7qfQrgGJqTTMfpcnCG",
-      "name": "Triple Blind",
-      "pitch": "2",
-      "cost": "1",
-      "power": "4",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "If you are Mortimer, this gets \"When this hits a hero, they choose Frailty, Inertia, or Bloodrot Pox. Create that token under their control.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA104",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA104.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "Bq7DQMGKb6DNBrqRqhCnM",
-      "name": "Triple Blind",
-      "pitch": "3",
-      "cost": "1",
-      "power": "3",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "If you are Mortimer, this gets \"When this hits a hero, they choose Frailty, Inertia, or Bloodrot Pox. Create that token under their control.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA105",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA105.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "Q7TpJ77BCKFPGDqKRDrJ6",
-      "name": "Viral Sampling",
-      "pitch": "1",
-      "cost": "0",
-      "power": "3",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Stealth**\n\n**Contract** - You are contracted to hit an infected opposing hero. Whenever you complete this contract, create a Silver token.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA106",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA106.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "JKHQ6hCBnNMdq6np8Ng8c",
-      "name": "Viral Sampling",
-      "pitch": "2",
-      "cost": "0",
-      "power": "2",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Action - Attack",
-      "functional_text": "**Stealth**\n\n**Contract** - You are contracted to hit an infected opposing hero. Whenever you complete this contract, create a Silver token.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA107",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA107.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "c9jDKPRRdRBnq9RNtmFPM",
-      "name": "Easy Prey",
-      "pitch": "1",
-      "cost": "0",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Attack Reaction",
-      "functional_text": "Target Assassin attack gets +3{p} while it's attacking an infected hero.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Attack Reaction"
-      ],
-      "printings": [
-        {
-          "id": "MPA115",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA115.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "BtJP8kzDwHB6bwkBRztjm",
-      "name": "Easy Prey",
-      "pitch": "2",
-      "cost": "0",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Attack Reaction",
-      "functional_text": "Target Assassin attack gets +2{p} while it's attacking an infected hero.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Attack Reaction"
-      ],
-      "printings": [
-        {
-          "id": "MPA116",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA116.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "Kjdh9hrLNkzPfjjrR8n8P",
-      "name": "Easy Prey",
-      "pitch": "3",
-      "cost": "0",
-      "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Attack Reaction",
-      "functional_text": "Target Assassin attack gets +1{p} while it's attacking an infected hero.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Attack Reaction"
-      ],
-      "printings": [
-        {
-          "id": "MPA117",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA117.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "Qkd9Cdwh6bRzJcWWKrHRt",
-      "name": "Festering Exhaustion",
-      "pitch": "2",
-      "cost": "1",
-      "power": "",
-      "defense": "2",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Attack Reaction",
-      "functional_text": "Target Assassin attack action card gets **go again** and \"When this hits a hero, create an Inertia token under their control.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Attack Reaction"
-      ],
-      "printings": [
-        {
-          "id": "MPA118",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA118.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "dc7gp6Q6RjQM6RjgRrbPj",
-      "name": "Festering Rot",
-      "pitch": "2",
-      "cost": "1",
-      "power": "",
-      "defense": "2",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Attack Reaction",
-      "functional_text": "Target Assassin attack action card gets **go again** and \"When this hits a hero, create a Bloodrot Pox token under their control.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Attack Reaction"
-      ],
-      "printings": [
-        {
-          "id": "MPA119",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA119.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "rwcwPjdMJtkkdjTKhDQ8z",
-      "name": "Festering Weakness",
-      "pitch": "2",
-      "cost": "1",
-      "power": "",
-      "defense": "2",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Attack Reaction",
-      "functional_text": "Target Assassin attack action card gets **go again** and \"When this hits a hero, create a Frailty token under their control.\"",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Assassin",
-        "Attack Reaction"
-      ],
-      "printings": [
-        {
-          "id": "MPA120",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA120.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "whMLddCwLmFkWnHTL7LNw",
-      "name": "Seed Bloodrot",
-      "pitch": "3",
-      "cost": "0",
-      "power": "",
-      "defense": "",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Instant",
-      "functional_text": "Create a Bloodrot Pox token under each hero's control.",
-      "added": "2026-10-29T04:39:57Z",
-      "types": [
-        "Assassin",
-        "Instant"
-      ],
-      "printings": [
-        {
-          "id": "MPA125",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA125.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "7wjbHgKFCTpf8kGQ9wRCf",
-      "name": "Seed Frailty",
-      "pitch": "3",
-      "cost": "0",
-      "power": "",
-      "defense": "",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Assassin Instant",
-      "functional_text": "Create a Frailty token under each hero's control.",
-      "added": "2026-10-29T04:39:57Z",
-      "types": [
-        "Assassin",
-        "Instant"
-      ],
-      "printings": [
-        {
-          "id": "MPA126",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA126.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "wFhdQtTRnt9fFk9fmtQtL",
-      "name": "Puredew Panacea",
-      "pitch": "",
-      "cost": "",
-      "power": "",
-      "defense": "",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Generic Equipment - Off-Hand",
-      "functional_text": "**Action** - Destroy this: **Cure** a disease you control. If you do, gain 1{h}. **Go again**",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Generic",
-        "Equipment",
-        "Off-Hand"
-      ],
-      "printings": [
-        {
-          "id": "MPA132",
-          "set_id": "MPA",
-          "rarity": "M",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA132.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "LBhqb8DDP8GQm9tP9nfJb",
-      "name": "Needlebane Cowl",
-      "pitch": "",
-      "cost": "",
-      "power": "",
-      "defense": "1",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Generic Equipment - Head",
-      "functional_text": "When this defends a dagger, this gets +1{d}.\n\n**Blade Break**",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Generic",
-        "Equipment",
-        "Head"
-      ],
-      "printings": [
-        {
-          "id": "MPA137",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA137.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "dBDcjnLWGqcWgpjfjcqfk",
-      "name": "Needlebane Coat",
-      "pitch": "",
-      "cost": "",
-      "power": "",
-      "defense": "1",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Generic Equipment - Chest",
-      "functional_text": "When this defends a dagger, this gets +1{d}.\n\n**Blade Break**",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Generic",
-        "Equipment",
-        "Chest"
-      ],
-      "printings": [
-        {
-          "id": "MPA138",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA138.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "TjdKmg6CRbmnffztCNmqh",
-      "name": "Needlebane Gauntlets",
-      "pitch": "",
-      "cost": "",
-      "power": "",
-      "defense": "1",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Generic Equipment - Arms",
-      "functional_text": "When this defends a dagger, this gets +1{d}.\n\n**Blade Break**",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Generic",
-        "Equipment",
-        "Arms"
-      ],
-      "printings": [
-        {
-          "id": "MPA139",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA139.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "TmFzFPCnBznFNdpHqqfHK",
-      "name": "Needlebane Steppers",
-      "pitch": "",
-      "cost": "",
-      "power": "",
-      "defense": "1",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Generic Equipment - Legs",
-      "functional_text": "When this defends a dagger, this gets +1{d}.\n\n**Blade Break**",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Generic",
-        "Equipment",
-        "Legs"
-      ],
-      "printings": [
-        {
-          "id": "MPA140",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA140.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "gNrLqwbQNNnNrPBRDGNCw",
-      "name": "Banger!",
-      "pitch": "3",
-      "cost": "2",
-      "power": "1",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Generic Action - Attack",
-      "functional_text": "If this is defended, it gets +6{p}.\n\n**Instant** - Discard this: Create a Silver token.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Generic",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA141",
-          "set_id": "MPA",
-          "rarity": "M",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA141.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "j87TtQ8N8cpQfJ9GTGTpc",
-      "name": "Self-determination",
-      "pitch": "3",
-      "cost": "2",
-      "power": "4",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Generic Action - Attack",
-      "functional_text": "**Instant** - Discard this: Until end of turn, opponents can't create tokens under your control.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Generic",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA142",
-          "set_id": "MPA",
-          "rarity": "M",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA142.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "fb7MfdDMjFjhf8Lr86fLw",
-      "name": "Free of Burdens",
-      "pitch": "1",
-      "cost": "2",
-      "power": "6",
-      "defense": "2",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Generic Action - Attack",
-      "functional_text": "**Once per Turn Instant** - Destroy an aura token you control: This gets +1{p}.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Generic",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA147",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA147.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "MkH9LhJw6Wrrf6rqTcztJ",
-      "name": "Free of Burdens",
-      "pitch": "2",
-      "cost": "2",
-      "power": "5",
-      "defense": "2",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Generic Action - Attack",
-      "functional_text": "**Once per Turn Instant** - Destroy an aura token you control: This gets +1{p}.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Generic",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA148",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA148.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "QK7rMkzFhBjWDmMrhDKTq",
-      "name": "Free of Burdens",
-      "pitch": "3",
-      "cost": "2",
-      "power": "4",
-      "defense": "2",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Generic Action - Attack",
-      "functional_text": "**Once per Turn Instant** - Destroy an aura token you control: This gets +1{p}.",
-      "added": "2026-11-05T04:43:15Z",
-      "types": [
-        "Generic",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "MPA149",
-          "set_id": "MPA",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA149.webp"
-        }
-      ]
-    },
-    {
       "unique_id": "jDkMK8ncQnwRBGbRqw7tB",
       "name": "Mortimer's Lab",
       "pitch": "",
@@ -2839,10 +332,863 @@
       ],
       "printings": [
         {
+          "id": "FAB524",
+          "set_id": "FAB",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/FAB524-MV.webp"
+        },
+        {
           "id": "OBK000",
           "set_id": "OBK",
           "rarity": "B",
           "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK000.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "6TLzPd8NRmzGMWFck9BMb",
+      "name": "Back Alley Bloodbank",
+      "pitch": "1",
+      "cost": "1",
+      "power": "5",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Chaos Action - Attack",
+      "functional_text": "When an activated ability or action card effect puts this face-up into a zone from your deck, create a Bloodrot Pox token under a hero's control.",
+      "added": "2026-10-29T04:39:57Z",
+      "types": [
+        "Chaos",
+        "Action",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "FAB525",
+          "set_id": "FAB",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/FAB525-MV.webp"
+        },
+        {
+          "id": "OBK040",
+          "set_id": "OBK",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK040.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "kHq89LW6PTJcdbB8gmDj8",
+      "name": "Back Alley Bilebank",
+      "pitch": "2",
+      "cost": "1",
+      "power": "4",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Chaos Action - Attack",
+      "functional_text": "When an activated ability or action card effect puts this face-up into a zone from your deck, create an Exertion token under a hero's control.",
+      "added": "2026-10-29T04:39:57Z",
+      "types": [
+        "Chaos",
+        "Action",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "FAB526",
+          "set_id": "FAB",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/FAB526-MV.webp"
+        },
+        {
+          "id": "OBK041",
+          "set_id": "OBK",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK041.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "zWLCtHgffkKdLgfQpr9mB",
+      "name": "Back Alley Plasmabank",
+      "pitch": "3",
+      "cost": "1",
+      "power": "3",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Chaos Action - Attack",
+      "functional_text": "When an activated ability or action card effect puts this face-up into a zone from your deck, create an Inertia token under a hero's control.",
+      "added": "2026-10-29T04:39:57Z",
+      "types": [
+        "Chaos",
+        "Action",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "FAB527",
+          "set_id": "FAB",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/FAB527-MV.webp"
+        },
+        {
+          "id": "OBK042",
+          "set_id": "OBK",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK042.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "FpnmfwjL9jhPPfdQGm8w9",
+      "name": "Curative Ceremony",
+      "pitch": "1",
+      "cost": "0",
+      "power": "4",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Chaos Action - Attack",
+      "functional_text": "As an additional cost to play this, each hero **cures** a disease they control if able. Choose a mode for each disease cured this way;\n\n- This gets +2{p}.\n- This gets **go again**.\n- This gets **veil**.",
+      "added": "2026-10-14T05:56:50Z",
+      "types": [
+        "Chaos",
+        "Action",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "FAB529",
+          "set_id": "FAB",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/FAB529-CF.webp"
+        },
+        {
+          "id": "OBK023",
+          "set_id": "OBK",
+          "rarity": "M",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK023.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "MfmcH9RPntmhjwTJnTtd9",
+      "name": "Bloodrot Courier",
+      "pitch": "1",
+      "cost": "2",
+      "power": "4",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Chaos Action - Attack",
+      "functional_text": "When this hits a hero, create a Bloodrot Pox token under the attacking and defending heroes' control.\n\n**Go again**",
+      "added": "2026-10-29T04:39:57Z",
+      "types": [
+        "Chaos",
+        "Action",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "FAB530",
+          "set_id": "FAB",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/FAB530-RF.webp"
+        },
+        {
+          "id": "OBK043",
+          "set_id": "OBK",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK043.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "hTtbrDwGk9hHnrdMGLrPf",
+      "name": "Exertion Courier",
+      "pitch": "2",
+      "cost": "3",
+      "power": "4",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Chaos Action - Attack",
+      "functional_text": "When this hits a hero, create an Exertion token under the attacking and defending heroes' control.\n\n**Go again**",
+      "added": "2026-10-29T04:39:57Z",
+      "types": [
+        "Chaos",
+        "Action",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "FAB531",
+          "set_id": "FAB",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/FAB531-RF.webp"
+        },
+        {
+          "id": "OBK044",
+          "set_id": "OBK",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK044.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "GkJbDtHwc7KdhCpNR9m8T",
+      "name": "Inertia Courier",
+      "pitch": "3",
+      "cost": "4",
+      "power": "4",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Chaos Action - Attack",
+      "functional_text": "When this hits a hero, create an Inertia token under the attacking and defending heroes' control.\n\n**Go again**",
+      "added": "2026-10-29T04:39:57Z",
+      "types": [
+        "Chaos",
+        "Action",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "FAB532",
+          "set_id": "FAB",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/FAB532-RF.webp"
+        },
+        {
+          "id": "OBK045",
+          "set_id": "OBK",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK045.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "zGqKCptTKgPgqtgWBJGDw",
+      "name": "Exertion",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Generic Token - Disease Aura",
+      "functional_text": "Whenever you play a card from hand, lose 1{h}.\n\nAt the beginning of your end phase, destroy this.",
+      "added": "2026-10-14T05:56:50Z",
+      "types": [
+        "Generic",
+        "Token",
+        "Disease",
+        "Aura"
+      ],
+      "printings": [
+        {
+          "id": "FAB534",
+          "set_id": "FAB",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/FAB534-RF.webp"
+        },
+        {
+          "id": "SLV035",
+          "set_id": "SLV",
+          "rarity": "B",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SLV035.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "hJ96HRtFL7kLcjFJ8bccK",
+      "name": "Cogwerx Gyrostriders",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "0",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Mechanologist / Ranger Equipment - Legs",
+      "functional_text": "This can't be untapped during your end phase.\n\n**Instant** - {t}: {u} your hero.\n\n**Instant** - Destroy this: The next attack action card you play from arsenal this turn gets **go again**. Activate this only if you haven't activated this card this turn.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Mechanologist",
+        "Ranger",
+        "Equipment",
+        "Legs"
+      ],
+      "printings": [
+        {
+          "id": "FAB560",
+          "set_id": "FAB",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/FAB560-MV.webp"
+        },
+        {
+          "id": "OBK238",
+          "set_id": "OBK",
+          "rarity": "L",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK238-RF.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "kjK7Hm7RRHLbJ9PWBHKf9",
+      "name": "Vyle, Catalyst of Collapse",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "40",
+      "intelligence": "4",
+      "arcane": "",
+      "type_text": "Chaos Ranger Hero",
+      "functional_text": "**Instant** - {r}{r}, {t}: Each hero puts the top card of their deck face-up into their arsenal. Activate this only during your turn.\n\nIf an opponent has a face-up card in their arsenal, your arrow attacks get +1{p}.",
+      "added": "2026-10-14T05:56:50Z",
+      "types": [
+        "Chaos",
+        "Ranger",
+        "Hero"
+      ],
+      "printings": [
+        {
+          "id": "GEM220",
+          "set_id": "GEM",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/GEM220-MV.webp"
+        },
+        {
+          "id": "OBK012",
+          "set_id": "OBK",
+          "rarity": "B",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK012.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "Nw6hwpnJfGtBnM798jPGh",
+      "name": "Azalea, Ace of Spades",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "38",
+      "intelligence": "4",
+      "arcane": "",
+      "type_text": "Assassin Ranger Hero",
+      "functional_text": "**Instant** - {t}, put a card from your arsenal on the bottom of your deck: Put the top card of your deck face-up into your arsenal. If it has stealth, it gets +1{p} and **go again** this turn. If it's an arrow, it gets **veil** this turn.",
+      "added": "2026-10-14T05:56:50Z",
+      "types": [
+        "Assassin",
+        "Ranger",
+        "Hero"
+      ],
+      "printings": [
+        {
+          "id": "HER176",
+          "set_id": "HER",
+          "rarity": "P",
+          "image_url": null
+        },
+        {
+          "id": "OBK080",
+          "set_id": "OBK",
+          "rarity": "B",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK080.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "LKgRPgjPC6jCczFRw7jCB",
+      "name": "α-01, First Cogwarden",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "19",
+      "intelligence": "4",
+      "arcane": "",
+      "type_text": "Mechanologist Ranger Hero - Young",
+      "functional_text": "**Instant** - {r}, {t}: Put an arrow you've banished from boosting this turn face-up into your arsenal. If you do, put two +1{p} counters on it.\n\n**Instant** - {r}, {t}: The next arrow with a +1{p} counter you play this turn gets **go again**.",
+      "added": "2026-10-14T05:56:50Z",
+      "types": [
+        "Mechanologist",
+        "Ranger",
+        "Hero",
+        "Young"
+      ],
+      "printings": [
+        {
+          "id": "JDG093",
+          "set_id": "JDG",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/JDG093-MV.webp"
+        },
+        {
+          "id": "OBK089",
+          "set_id": "OBK",
+          "rarity": "B",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK089.webp"
+        },
+        {
+          "id": "SFC001",
+          "set_id": "SFC",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SFC001.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "DGNGRqjMqnjM8cRHF9wKM",
+      "name": "One-Click Pinpointer",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Ranger Weapon - Bow (1H)",
+      "functional_text": "**Action** - {t}: Put all cards from your arsenal on the bottom of your deck. Put an arrow from your hand face-up into your arsenal. If you control a tapped bow, this costs {r} more to activate. **Go again**",
+      "added": "2026-10-14T05:56:50Z",
+      "types": [
+        "Ranger",
+        "Weapon",
+        "Bow",
+        "1H"
+      ],
+      "printings": [
+        {
+          "id": "LGS470",
+          "set_id": "LGS",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/LGS470-MV.webp"
+        },
+        {
+          "id": "OBK175",
+          "set_id": "OBK",
+          "rarity": "B",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK175.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "LgRnqFJWJ6hJD7GLkwKBH",
+      "name": "Morbid Shears",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Necromancer Weapon - Shears (2H)",
+      "functional_text": "**Instant** - {r}{r}{r}, {t}: Cut your deck, then put the top card into your graveyard.\n\nThe first time you hit an opponent each turn, you may {u} this. If you do, {t} this and destroy an equipment they control.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Necromancer",
+        "Weapon",
+        "Shears",
+        "2H"
+      ],
+      "printings": [
+        {
+          "id": "LSS026",
+          "set_id": "LSS",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/LSS026-RF.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "qzjgnmQ8LKNzh9rzhzrhb",
+      "name": "Cut to Shreds",
+      "pitch": "1",
+      "cost": "3",
+      "power": "7",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Necromancer Action - Attack",
+      "functional_text": "When this attacks, you may {t} a shears you control. If you do, this gets **piercing 2**.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Necromancer",
+        "Action",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "LSS027",
+          "set_id": "LSS",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/LSS027.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "8mmDbBpTBTH8BQLjDWhFg",
+      "name": "Skull Candy",
+      "pitch": "3",
+      "cost": "3",
+      "power": "",
+      "defense": "2",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Necromancer Action Equipment - Head",
+      "functional_text": "Equip this.\n\n**Action** - Destroy this: Target hero discards a card. **Go again**\n\n**Battleworn**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Necromancer",
+        "Action",
+        "Equipment",
+        "Head"
+      ],
+      "printings": [
+        {
+          "id": "LSS029",
+          "set_id": "LSS",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/LSS029-MV.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "JGPWTjMGtdpG8mPmPpH7P",
+      "name": "Sugar Casket",
+      "pitch": "3",
+      "cost": "3",
+      "power": "",
+      "defense": "2",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Necromancer Action Equipment - Chest",
+      "functional_text": "Equip this.\n\n**Action** - Destroy this: Gain {r}{r}{r}. **Go again**\n\n**Battleworn**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Necromancer",
+        "Action",
+        "Equipment",
+        "Chest"
+      ],
+      "printings": [
+        {
+          "id": "LSS030",
+          "set_id": "LSS",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/LSS030-MV.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "HCh7PjKLBtRq6kNjpFJR8",
+      "name": "Death's Door Knocker",
+      "pitch": "3",
+      "cost": "3",
+      "power": "",
+      "defense": "2",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Necromancer Action Equipment - Arms",
+      "functional_text": "Equip this.\n\n**Action** - Destroy this: Your next attack this turn gets +3{p}. **Go again**\n\n**Battleworn**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Necromancer",
+        "Action",
+        "Equipment",
+        "Arms"
+      ],
+      "printings": [
+        {
+          "id": "LSS031",
+          "set_id": "LSS",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/LSS031-MV.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "89ckj6czdkwJcj6zDtFmT",
+      "name": "Hemlock Heels",
+      "pitch": "3",
+      "cost": "3",
+      "power": "",
+      "defense": "2",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Necromancer Action Equipment - Legs",
+      "functional_text": "Equip this.\n\n**Action** - Destroy this: Your attacks this turn get **dominate**. **Go again**\n\n**Battleworn**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Necromancer",
+        "Action",
+        "Equipment",
+        "Legs"
+      ],
+      "printings": [
+        {
+          "id": "LSS032",
+          "set_id": "LSS",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/LSS032-MV.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "KCQKDTqTpcpczRfq77wjQ",
+      "name": "Adaptive Cadaver",
+      "pitch": "3",
+      "cost": "3",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Necromancer Instant Equipment",
+      "functional_text": "Equip this.\n\n**Modular**\n\n**Instant** - Destroy this: Prevent the next 3 damage that would be dealt to you this turn.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Necromancer",
+        "Instant",
+        "Equipment"
+      ],
+      "printings": [
+        {
+          "id": "LSS033",
+          "set_id": "LSS",
+          "rarity": "P",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/LSS033-MV.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "bMPQLLHcbPKkqDdFmH69f",
+      "name": "Babaza, Bloodbeat Heartfather",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "40",
+      "intelligence": "4",
+      "arcane": "",
+      "type_text": "Brute Hero",
+      "functional_text": "**Instant** - {t}: Choose 1. Activate this only if you've beaten chest this turn;\n\n- Create an Agility token.\n\n- Create a Might token.\n\n- **Intimidate** target hero.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Brute",
+        "Hero"
+      ],
+      "printings": [
+        {
+          "id": "MPB002",
+          "set_id": "MPB",
+          "rarity": "B",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPB002.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "fwczTJBDpzCcNK8WpW89d",
+      "name": "Babaza",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "20",
+      "intelligence": "4",
+      "arcane": "",
+      "type_text": "Brute Hero - Young",
+      "functional_text": "**Instant** - {t}: Choose 1. Activate this only if you've beaten chest this turn;\n\n- Create an Agility token.\n\n- Create a Might token.\n\n- **Intimidate** target hero.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Brute",
+        "Hero",
+        "Young"
+      ],
+      "printings": [
+        {
+          "id": "MPB003",
+          "set_id": "MPB",
+          "rarity": "B",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPB003.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "qf6R6Cr6GFLrGMbQt9fqw",
+      "name": "Zuul, Clubcaste",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "40",
+      "intelligence": "4",
+      "arcane": "",
+      "type_text": "Brute Hero",
+      "functional_text": "Your club attacks with 6 or more {p} get **go again**.\n\n**Instant** - {t}: Create a Might token. Activate this only if you've hit with a club this turn.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Brute",
+        "Hero"
+      ],
+      "printings": [
+        {
+          "id": "MPB004",
+          "set_id": "MPB",
+          "rarity": "B",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPB004.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "cH8fWmKp7nmcFhGQnKtD9",
+      "name": "Zuul",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "20",
+      "intelligence": "4",
+      "arcane": "",
+      "type_text": "Brute Hero - Young",
+      "functional_text": "Your club attacks with 6 or more {p} get **go again**.\n\n**Instant** - {t}: Create a Might token. Activate this only if you've hit with a club this turn.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Brute",
+        "Hero",
+        "Young"
+      ],
+      "printings": [
+        {
+          "id": "MPB005",
+          "set_id": "MPB",
+          "rarity": "B",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPB005.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "9zNGBHdJFDLQwrfPFnJ7n",
+      "name": "Deathbeat Bludgeon",
+      "pitch": "",
+      "cost": "",
+      "power": "4",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Brute Weapon - Club (2H)",
+      "functional_text": "**Action** - {r}{r}, {t}: **Attack**\n\nIf you've discarded a card with 6 or more {p} this turn, this gets +1{p}.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Brute",
+        "Weapon",
+        "2H",
+        "Club"
+      ],
+      "printings": [
+        {
+          "id": "MPB006",
+          "set_id": "MPB",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPB006.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "k88BFjhttJFpGnbG6rPdj",
+      "name": "Tenderized",
+      "pitch": "2",
+      "cost": "3",
+      "power": "6",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Brute Action - Attack",
+      "functional_text": "When this hits a hero, they lose X{h}, where X is the total damage dealt to them by clubs this turn.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Brute",
+        "Action",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "MPB034",
+          "set_id": "MPB",
+          "rarity": "M",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPB034.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "TQH7dqp9bqWdFBMCPpdg6",
+      "name": "Beat of Savagery",
+      "pitch": "3",
+      "cost": "0",
+      "power": "",
+      "defense": "2",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Brute Action",
+      "functional_text": "**Beat Chest**\n\nIf you've beaten chest this turn, gain {r}{r}{r}{r}.\n\n**Go again**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Brute",
+        "Action"
+      ],
+      "printings": [
+        {
+          "id": "MPB117",
+          "set_id": "MPB",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPB117.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "KCrCQbzhcpBPkMrpkGgNh",
+      "name": "Fury",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Brute Token - Aura",
+      "functional_text": "At the start of your turn, destroy this and you've beaten chest this turn.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Brute",
+        "Token",
+        "Aura"
+      ],
+      "printings": [
+        {
+          "id": "MPB131",
+          "set_id": "MPB",
+          "rarity": "V",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPB131-MV.webp"
         }
       ]
     },
@@ -2877,6 +1223,90 @@
           "set_id": "SLV",
           "rarity": "R",
           "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SLV001.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "Dt7KJKkRN7TfCmncMBn8k",
+      "name": "Virulent Cascade",
+      "pitch": "1",
+      "cost": "0",
+      "power": "3",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Chaos Assassin Action - Attack",
+      "functional_text": "**Stealth**\n\nWhen this attacks, choose Exertion, Inertia, or Bloodrot Pox at random and create that token under your control.\n\nIf you and the defending hero are infected, this gets +1{p} and **go again**.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Chaos",
+        "Assassin",
+        "Action",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "OBK003",
+          "set_id": "OBK",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK003.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "zhhfhTBJRbbBLL9pLchLh",
+      "name": "Virulent Cascade",
+      "pitch": "2",
+      "cost": "0",
+      "power": "2",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Chaos Assassin Action - Attack",
+      "functional_text": "**Stealth**\n\nWhen this attacks, choose Exertion, Inertia, or Bloodrot Pox at random and create that token under your control.\n\nIf you and the defending hero are infected, this gets +1{p} and **go again**.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Chaos",
+        "Assassin",
+        "Action",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "OBK004",
+          "set_id": "OBK",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK004.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "nzLMjHMFN6BKHH6bc8ThF",
+      "name": "Virulent Cascade",
+      "pitch": "3",
+      "cost": "0",
+      "power": "1",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Chaos Assassin Action - Attack",
+      "functional_text": "**Stealth**\n\nWhen this attacks, choose Exertion, Inertia, or Bloodrot Pox at random and create that token under your control.\n\nIf you and the defending hero are infected, this gets +1{p} and **go again**.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Chaos",
+        "Assassin",
+        "Action",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "OBK005",
+          "set_id": "OBK",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK005.webp"
         }
       ]
     },
@@ -2937,29 +1367,29 @@
       ]
     },
     {
-      "unique_id": "kjK7Hm7RRHLbJ9PWBHKf9",
-      "name": "Vyle, Catalyst of Collapse",
-      "pitch": "",
-      "cost": "",
+      "unique_id": "rKHTGjGBfcH8BzJpjNnJB",
+      "name": "Change of Mind",
+      "pitch": "3",
+      "cost": "0",
       "power": "",
-      "defense": "",
-      "health": "40",
-      "intelligence": "4",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
       "arcane": "",
-      "type_text": "Chaos Ranger Hero",
-      "functional_text": "**Instant** - {r}{r}, {t}: Each hero puts the top card of their deck face-up into their arsenal. Activate this only during your turn.\n\nIf an opponent has a face-up card in their arsenal, your arrow attacks get +1{p}.",
-      "added": "2026-10-14T05:56:50Z",
+      "type_text": "Chaos Mechanologist Instant",
+      "functional_text": "**Min Specialization**\n\nFlip your hero. If you flip into your {^} face, gain {r}{r}. If you flip into your {v} face, your next attack this turn gets +2{p}.",
+      "added": "2026-11-30T03:18:14Z",
       "types": [
         "Chaos",
-        "Ranger",
-        "Hero"
+        "Mechanologist",
+        "Instant"
       ],
       "printings": [
         {
-          "id": "OBK012",
+          "id": "OBK009",
           "set_id": "OBK",
-          "rarity": "B",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK012.webp"
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK009.webp"
         }
       ]
     },
@@ -2992,29 +1422,89 @@
       ]
     },
     {
-      "unique_id": "FpnmfwjL9jhPPfdQGm8w9",
-      "name": "Curative Ceremony",
+      "unique_id": "CfLN8QKW9frWLwm7NLPNg",
+      "name": "Eidetic Endpoint",
       "pitch": "1",
-      "cost": "0",
+      "cost": "1",
       "power": "4",
       "defense": "3",
       "health": "",
       "intelligence": "",
       "arcane": "",
-      "type_text": "Chaos Action - Attack",
-      "functional_text": "As an additional cost to play this, each hero **cures** a disease they control if able. Choose a mode for each disease cured this way;\n\n- This gets +2{p}.\n- This gets **go again**.\n- This gets **veil**.",
-      "added": "2026-10-14T05:56:50Z",
+      "type_text": "Chaos Ranger Action - Arrow Attack",
+      "functional_text": "When this is put face-up into your arsenal, turn all cards in all arsenals face-up.\n\n**Go again**",
+      "added": "2026-11-30T03:18:14Z",
       "types": [
         "Chaos",
+        "Ranger",
         "Action",
+        "Arrow",
         "Attack"
       ],
       "printings": [
         {
-          "id": "OBK023",
+          "id": "OBK015",
           "set_id": "OBK",
-          "rarity": "M",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK023.webp"
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK015.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "NrRGkGdNtDPPRGkmcTWBL",
+      "name": "Eidetic Endpoint",
+      "pitch": "2",
+      "cost": "1",
+      "power": "3",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Chaos Ranger Action - Arrow Attack",
+      "functional_text": "When this is put face-up into your arsenal, turn all cards in all arsenals face-up.\n\n**Go again**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Chaos",
+        "Ranger",
+        "Action",
+        "Arrow",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "OBK016",
+          "set_id": "OBK",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK016.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "pfjRDH9MJbNtF8bTNGJQH",
+      "name": "Eidetic Endpoint",
+      "pitch": "3",
+      "cost": "1",
+      "power": "2",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Chaos Ranger Action - Arrow Attack",
+      "functional_text": "When this is put face-up into your arsenal, turn all cards in all arsenals face-up.\n\n**Go again**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Chaos",
+        "Ranger",
+        "Action",
+        "Arrow",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "OBK017",
+          "set_id": "OBK",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK017.webp"
         }
       ]
     },
@@ -3176,168 +1666,6 @@
       ]
     },
     {
-      "unique_id": "6TLzPd8NRmzGMWFck9BMb",
-      "name": "Back Alley Bloodbank",
-      "pitch": "1",
-      "cost": "1",
-      "power": "5",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Chaos Action - Attack",
-      "functional_text": "When an activated ability or action card effect puts this face-up into a zone from your deck, create a Bloodrot Pox token under a hero's control.",
-      "added": "2026-10-29T04:39:57Z",
-      "types": [
-        "Chaos",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "OBK040",
-          "set_id": "OBK",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK040.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "kHq89LW6PTJcdbB8gmDj8",
-      "name": "Back Alley Bilebank",
-      "pitch": "2",
-      "cost": "1",
-      "power": "4",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Chaos Action - Attack",
-      "functional_text": "When an activated ability or action card effect puts this face-up into a zone from your deck, create an Exertion token under a hero's control.",
-      "added": "2026-10-29T04:39:57Z",
-      "types": [
-        "Chaos",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "OBK041",
-          "set_id": "OBK",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK041.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "zWLCtHgffkKdLgfQpr9mB",
-      "name": "Back Alley Plasmabank",
-      "pitch": "3",
-      "cost": "1",
-      "power": "3",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Chaos Action - Attack",
-      "functional_text": "When an activated ability or action card effect puts this face-up into a zone from your deck, create an Inertia token under a hero's control.",
-      "added": "2026-10-29T04:39:57Z",
-      "types": [
-        "Chaos",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "OBK042",
-          "set_id": "OBK",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK042.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "MfmcH9RPntmhjwTJnTtd9",
-      "name": "Bloodrot Courier",
-      "pitch": "1",
-      "cost": "2",
-      "power": "4",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Chaos Action - Attack",
-      "functional_text": "When this hits a hero, create a Bloodrot Pox token under the attacking and defending heroes' control.\n\n**Go again**",
-      "added": "2026-10-29T04:39:57Z",
-      "types": [
-        "Chaos",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "OBK043",
-          "set_id": "OBK",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK043.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "hTtbrDwGk9hHnrdMGLrPf",
-      "name": "Exertion Courier",
-      "pitch": "2",
-      "cost": "2",
-      "power": "3",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Chaos Action - Attack",
-      "functional_text": "When this hits a hero, create an Exertion token under the attacking and defending heroes' control.\n\n**Go again**",
-      "added": "2026-10-29T04:39:57Z",
-      "types": [
-        "Chaos",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "OBK044",
-          "set_id": "OBK",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK044.webp"
-        }
-      ]
-    },
-    {
-      "unique_id": "GkJbDtHwc7KdhCpNR9m8T",
-      "name": "Inertia Courier",
-      "pitch": "3",
-      "cost": "2",
-      "power": "2",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Chaos Action - Attack",
-      "functional_text": "When this hits a hero, create an Inertia token under the attacking and defending heroes' control.\n\n**Go again**",
-      "added": "2026-10-29T04:39:57Z",
-      "types": [
-        "Chaos",
-        "Action",
-        "Attack"
-      ],
-      "printings": [
-        {
-          "id": "OBK045",
-          "set_id": "OBK",
-          "rarity": "C",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK045.webp"
-        }
-      ]
-    },
-    {
       "unique_id": "FHDbh8LrjpQFGqFFCbTpf",
       "name": "Exertion Bloom",
       "pitch": "2",
@@ -3471,29 +1799,86 @@
       ]
     },
     {
-      "unique_id": "Nw6hwpnJfGtBnM798jPGh",
-      "name": "Azalea, Ace of Spades",
-      "pitch": "",
-      "cost": "",
-      "power": "",
-      "defense": "",
-      "health": "38",
-      "intelligence": "4",
+      "unique_id": "n9qzfBhnGtztGcDN6cCDt",
+      "name": "Kickback",
+      "pitch": "1",
+      "cost": "0",
+      "power": "3",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
       "arcane": "",
-      "type_text": "Assassin Ranger Hero",
-      "functional_text": "**Instant** - {t}, put a card from your arsenal on the bottom of your deck: Put the top card of your deck face-up into your arsenal. If it has stealth, it gets +1{p} and **go again** this turn. If it's an arrow, it gets **veil** this turn.",
-      "added": "2026-10-14T05:56:50Z",
+      "type_text": "Assassin Mechanologist Action - Attack",
+      "functional_text": "**Boost**\n\n**Stealth**",
+      "added": "2026-11-30T03:18:14Z",
       "types": [
         "Assassin",
-        "Ranger",
-        "Hero"
+        "Mechanologist",
+        "Action",
+        "Attack"
       ],
       "printings": [
         {
-          "id": "OBK080",
+          "id": "OBK074",
           "set_id": "OBK",
-          "rarity": "B",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK080.webp"
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK074.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "GcNdjgNp7LhLTMLKB8tJJ",
+      "name": "Kickback",
+      "pitch": "2",
+      "cost": "0",
+      "power": "2",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Assassin Mechanologist Action - Attack",
+      "functional_text": "**Boost**\n\n**Stealth**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Assassin",
+        "Mechanologist",
+        "Action",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "OBK075",
+          "set_id": "OBK",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK075.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "K6TpfbgF8BfLbHhNPwf7F",
+      "name": "Kickback",
+      "pitch": "3",
+      "cost": "0",
+      "power": "1",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Assassin Mechanologist Action - Attack",
+      "functional_text": "**Boost**\n\n**Stealth**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Assassin",
+        "Mechanologist",
+        "Action",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "OBK076",
+          "set_id": "OBK",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK076.webp"
         }
       ]
     },
@@ -3526,36 +1911,176 @@
       ]
     },
     {
-      "unique_id": "LKgRPgjPC6jCczFRw7jCB",
-      "name": "α-01, First Cogwarden",
-      "pitch": "",
-      "cost": "",
-      "power": "",
-      "defense": "",
-      "health": "19",
-      "intelligence": "4",
+      "unique_id": "6T76cLBPhqfhzHrmftkmh",
+      "name": "Whisper Shot",
+      "pitch": "1",
+      "cost": "0",
+      "power": "4",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
       "arcane": "",
-      "type_text": "Mechanologist Ranger Hero - Young",
-      "functional_text": "**Instant** - {r}, {t}: Put an arrow you've banished from boosting this turn face-up into your arsenal. If you do, put two +1{p} counters on it.\n\n**Instant** - {r}, {t}: The next arrow with a +1{p} counter you play this turn gets **go again**.",
-      "added": "2026-10-14T05:56:50Z",
+      "type_text": "Assassin Ranger Action - Arrow Attack",
+      "functional_text": "**Stealth**",
+      "added": "2026-11-30T03:18:14Z",
       "types": [
-        "Mechanologist",
+        "Assassin",
         "Ranger",
-        "Hero",
-        "Young"
+        "Action",
+        "Arrow",
+        "Attack"
       ],
       "printings": [
         {
-          "id": "OBK089",
+          "id": "OBK083",
           "set_id": "OBK",
-          "rarity": "B",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK089.webp"
-        },
-        {
-          "id": "SFC001",
-          "set_id": "SFC",
           "rarity": "R",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SFC001.webp"
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK083.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "9hRHzzLNTF7p68PLbLwcn",
+      "name": "Whisper Shot",
+      "pitch": "2",
+      "cost": "0",
+      "power": "3",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Assassin Ranger Action - Arrow Attack",
+      "functional_text": "**Stealth**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Assassin",
+        "Ranger",
+        "Action",
+        "Arrow",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "OBK084",
+          "set_id": "OBK",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK084.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "6NthCWztCQCPjzLqtWLpC",
+      "name": "Whisper Shot",
+      "pitch": "3",
+      "cost": "0",
+      "power": "2",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Assassin Ranger Action - Arrow Attack",
+      "functional_text": "**Stealth**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Assassin",
+        "Ranger",
+        "Action",
+        "Arrow",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "OBK085",
+          "set_id": "OBK",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK085.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "pnQJjRhcb9KkqRzjcfwwd",
+      "name": "Rocket-Powered Arrow",
+      "pitch": "1",
+      "cost": "1",
+      "power": "5",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Mechanologist Ranger Action - Arrow Attack",
+      "functional_text": "**Boost**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Mechanologist",
+        "Ranger",
+        "Action",
+        "Arrow",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "OBK091",
+          "set_id": "OBK",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK091.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "dtwdNnGrf988gdgCfHbKM",
+      "name": "Rocket-Powered Arrow",
+      "pitch": "2",
+      "cost": "1",
+      "power": "4",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Mechanologist Ranger Action - Arrow Attack",
+      "functional_text": "**Boost**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Mechanologist",
+        "Ranger",
+        "Action",
+        "Arrow",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "OBK092",
+          "set_id": "OBK",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK092.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "c8HmgzDm7LHTgLrctCz7f",
+      "name": "Rocket-Powered Arrow",
+      "pitch": "3",
+      "cost": "1",
+      "power": "3",
+      "defense": "3",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Mechanologist Ranger Action - Arrow Attack",
+      "functional_text": "**Boost**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Mechanologist",
+        "Ranger",
+        "Action",
+        "Arrow",
+        "Attack"
+      ],
+      "printings": [
+        {
+          "id": "OBK093",
+          "set_id": "OBK",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK093.webp"
         }
       ]
     },
@@ -3778,34 +2303,6 @@
       ]
     },
     {
-      "unique_id": "DGNGRqjMqnjM8cRHF9wKM",
-      "name": "One-Click Pinpointer",
-      "pitch": "",
-      "cost": "",
-      "power": "",
-      "defense": "",
-      "health": "",
-      "intelligence": "",
-      "arcane": "",
-      "type_text": "Ranger Weapon - Bow (1H)",
-      "functional_text": "**Action** - {t}: Put all cards from your arsenal on the bottom of your deck. Put an arrow from your hand face-up into your arsenal. If you control a tapped bow, this costs {r} more to activate. **Go again**",
-      "added": "2026-10-14T05:56:50Z",
-      "types": [
-        "Ranger",
-        "Weapon",
-        "Bow",
-        "1H"
-      ],
-      "printings": [
-        {
-          "id": "OBK175",
-          "set_id": "OBK",
-          "rarity": "B",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK175.webp"
-        }
-      ]
-    },
-    {
       "unique_id": "8Bm8jLcNbJrJPKQ6BRCjR",
       "name": "Incubator Implanter",
       "pitch": "1",
@@ -3862,6 +2359,33 @@
       ]
     },
     {
+      "unique_id": "LnBfh8HKdGPTKMwcgGpgz",
+      "name": "Codex of Exertion",
+      "pitch": "2",
+      "cost": "0",
+      "power": "",
+      "defense": "2",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Assassin / Ranger Action",
+      "functional_text": "Each hero puts a card from their arsenal into their hand. Each hero that does, draws a card.\n\nCreate a Ponder token under your control and an Exertion token under each opponent's control.\n\n**Go again**",
+      "added": "2026-11-30T04:36:35Z",
+      "types": [
+        "Assassin",
+        "Ranger",
+        "Action"
+      ],
+      "printings": [
+        {
+          "id": "OBK231",
+          "set_id": "OBK",
+          "rarity": "M",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK231.webp"
+        }
+      ]
+    },
+    {
       "unique_id": "WcRzC9HDdLLRqjHggtqH8",
       "name": "Cure-All Elixir",
       "pitch": "",
@@ -3888,8 +2412,116 @@
       ]
     },
     {
-      "unique_id": "zGqKCptTKgPgqtgWBJGDw",
-      "name": "Exertion",
+      "unique_id": "HCRm6R9mRkqhkqzLcGgFh",
+      "name": "Tourney Flip Visor",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "0",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event Equipment - Head",
+      "functional_text": "Equip this if able. Otherwise, flip the top card of the event deck.\n\n**Action** - {r}{r}{r}, destroy this: Flip the top 2 cards of the event deck. **Go again**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Equipment",
+        "Event",
+        "Head"
+      ],
+      "printings": [
+        {
+          "id": "SPW005",
+          "set_id": "SPW",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW005.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "KpNLQthKcWJz7dTgq6HcQ",
+      "name": "Tourney Blade Plate",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "0",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event Equipment - Chest",
+      "functional_text": "Equip this if able. Otherwise, flip the top card of the event deck.\n\n**Action** - Destroy this: Weapon attacks cost you {r} less to activate this turn. **Go again**",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Equipment",
+        "Event",
+        "Chest"
+      ],
+      "printings": [
+        {
+          "id": "SPW006",
+          "set_id": "SPW",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW006.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "bHnzMfJRmtr9wpQKwhLKg",
+      "name": "Tourney Hilt Holder",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "0",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event Equipment - Arms",
+      "functional_text": "Equip this if able. Otherwise, flip the top card of the event deck.\n\n**Attack Reaction** - Destroy this: Your weapon attacks get +1{p} this turn.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Equipment",
+        "Event",
+        "Arms"
+      ],
+      "printings": [
+        {
+          "id": "SPW007",
+          "set_id": "SPW",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW007.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "cTpzpMbJnzQfLqNHFF7gz",
+      "name": "Tourney Poleyns",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "0",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event Equipment - Legs",
+      "functional_text": "Equip this if able. Otherwise, flip the top card of the event deck.\n\n**Attack Reaction** - Destroy this: Target weapon attack gets **go again**.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Equipment",
+        "Event",
+        "Legs"
+      ],
+      "printings": [
+        {
+          "id": "SPW008",
+          "set_id": "SPW",
+          "rarity": "R",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW008.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "MNmJRNjBNhFcTKTQffcLT",
+      "name": "Sale at the Golden Anvil",
       "pitch": "",
       "cost": "",
       "power": "",
@@ -3897,21 +2529,419 @@
       "health": "",
       "intelligence": "",
       "arcane": "",
-      "type_text": "Generic Token - Disease Aura",
-      "functional_text": "Whenever you play a card from hand, lose 1{h}.\n\nAt the beginning of your end phase, destroy this.",
-      "added": "2026-10-14T05:56:50Z",
+      "type_text": "Event",
+      "functional_text": "Create a Gold token.\n\nEach hero may destroy any number of Gold tokens they control, then equip that many equipment from their graveyard.",
+      "added": "2026-11-30T03:18:14Z",
       "types": [
-        "Generic",
-        "Token",
-        "Disease",
-        "Aura"
+        "Event"
       ],
       "printings": [
         {
-          "id": "SLV035",
-          "set_id": "SLV",
-          "rarity": "B",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SLV035.webp"
+          "id": "SPW009",
+          "set_id": "SPW",
+          "rarity": "M",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW009.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "8d8C9g6tdRFJCWrFq7RgM",
+      "name": "Unleash Pandemonium",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event",
+      "functional_text": "Flip the top 3 cards of the event deck.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Event"
+      ],
+      "printings": [
+        {
+          "id": "SPW010",
+          "set_id": "SPW",
+          "rarity": "M",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW010.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "kpKzjwb7nqWTcL8hRPnWz",
+      "name": "Visit the Crystal Ball",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event",
+      "functional_text": "Look at the top 3 cards of the event deck. Put them back in any order.\n\nFlip the top card of the event deck.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Event"
+      ],
+      "printings": [
+        {
+          "id": "SPW011",
+          "set_id": "SPW",
+          "rarity": "M",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW011.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "rqRnqqfJFR6QjgnnPcPrH",
+      "name": "Trained Saurian",
+      "pitch": "",
+      "cost": "",
+      "power": "4",
+      "defense": "",
+      "health": "3",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event - Ally",
+      "functional_text": "This enters the arena under your control.\n\nAt the start of your action phase, this attacks each opposing hero with more {h} than you.\n\nWhen this hits a hero, destroy a card in their arsenal.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Event",
+        "Ally"
+      ],
+      "printings": [
+        {
+          "id": "SPW012",
+          "set_id": "SPW",
+          "rarity": "M",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW012.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "tTjwzCQ7PtMKPGT9nt8Wf",
+      "name": "Cutpurse Generosity",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event",
+      "functional_text": "Each hero creates a Gold token.\n\nEach Thief hero may **steal** a token from another hero.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Event"
+      ],
+      "printings": [
+        {
+          "id": "SPW013",
+          "set_id": "SPW",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW013.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "fd9JCLW8jD6cbBgTpM7JQ",
+      "name": "Den of Thieves",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event",
+      "functional_text": "Each Thief hero may **steal** a token from another hero.\n\nFlip the top card of the event deck.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Event"
+      ],
+      "printings": [
+        {
+          "id": "SPW014",
+          "set_id": "SPW",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW014.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "tRtNmJTK8kNtHLctnMT67",
+      "name": "Eeny, Meeny",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event",
+      "functional_text": "Your next attack this turn gets **go again**.\n\nThe next time you deal damage to the hero on your left this turn, gain 2{h}.\n\nThe next time you deal damage to the hero on your right this turn, draw a card.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Event"
+      ],
+      "printings": [
+        {
+          "id": "SPW015",
+          "set_id": "SPW",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW015.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "H8HdrcjBTWJpGFWfBHJkP",
+      "name": "Flip the Balance of Battle",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event",
+      "functional_text": "Create a Flurry token.\n\nUntil end of turn, whenever a weapon attacks hits, it gets **go again** and you flip the top card of the event deck.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Event"
+      ],
+      "printings": [
+        {
+          "id": "SPW017",
+          "set_id": "SPW",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW017.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "C98DWNLDh9LqNGMWHR6bQ",
+      "name": "Hit the Top",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event",
+      "functional_text": "Your next attack this turn gets +1{p}, **go again**, and \"When this hits, flip the top card of the event deck.\"",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Event"
+      ],
+      "printings": [
+        {
+          "id": "SPW018",
+          "set_id": "SPW",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW018.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "CLjQh9pdNmbgKkbRFbwGR",
+      "name": "On the Front Foot",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event",
+      "functional_text": "Your next attack this turn gets **go again**.\n\nIf this is the first event resolved this turn, flip the top card of the event deck.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Event"
+      ],
+      "printings": [
+        {
+          "id": "SPW020",
+          "set_id": "SPW",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW020.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "DqThLKQmnFTzNznjpnDRb",
+      "name": "Pint with a Pal",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event",
+      "functional_text": "Choose an opponent. You each gain 1{h} and **the crowd cheers** you both.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Event"
+      ],
+      "printings": [
+        {
+          "id": "SPW021",
+          "set_id": "SPW",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW021.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "dtQnCr9BQdm7M7ckmkKQL",
+      "name": "Regain Momentum",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event",
+      "functional_text": "**Sharpen** target weapon you control.\n\nIf you have less {h} than an opponent, flip the top card of the event deck.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Event"
+      ],
+      "printings": [
+        {
+          "id": "SPW022",
+          "set_id": "SPW",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW022.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "97KMQLQwH7g9JMqtzWKgH",
+      "name": "Reverse Psychology",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event",
+      "functional_text": "Until end of turn, whenever you attack a hero with more {h} than you, **wager** with them. The winner loses 1{h}.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Event"
+      ],
+      "printings": [
+        {
+          "id": "SPW023",
+          "set_id": "SPW",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW023.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "GKfWwqbGGzT9kN76wLWWC",
+      "name": "Start Swinging",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event",
+      "functional_text": "Each hero creates a Blade Dance and Flurry token.\n\n**The crowd cheers** each hero.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Event"
+      ],
+      "printings": [
+        {
+          "id": "SPW024",
+          "set_id": "SPW",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW024.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "KLtLnwkzgqttwmFPNQhzM",
+      "name": "Visit Smelter's Point",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event",
+      "functional_text": "**Sharpen** target weapon you control.\n\nIf this is the first event resolved this turn, flip the top card of the event deck.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Event"
+      ],
+      "printings": [
+        {
+          "id": "SPW025",
+          "set_id": "SPW",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW025.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "7KqHRnCBCjfRL6tpdrDzz",
+      "name": "Visit Blade's Edge",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event",
+      "functional_text": "**Sharpen** target weapon you control.\n\nYour next weapon attack this turn costs {r} less to activate.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Event"
+      ],
+      "printings": [
+        {
+          "id": "SPW026",
+          "set_id": "SPW",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW026.webp"
+        }
+      ]
+    },
+    {
+      "unique_id": "rbP6NPFwrwcD8hCKnG9wf",
+      "name": "Windmill Spin",
+      "pitch": "",
+      "cost": "",
+      "power": "",
+      "defense": "",
+      "health": "",
+      "intelligence": "",
+      "arcane": "",
+      "type_text": "Event",
+      "functional_text": "Your next weapon attack this turn targets all legal targets.\n\nUntil end of turn, whenever you attack a hero, wager with them. The winner creates a Gold token.",
+      "added": "2026-11-30T03:18:14Z",
+      "types": [
+        "Event"
+      ],
+      "printings": [
+        {
+          "id": "SPW028",
+          "set_id": "SPW",
+          "rarity": "C",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SPW028.webp"
         }
       ]
     }

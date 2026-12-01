@@ -39,8 +39,14 @@ describe("every set the corpus carries a card from", () => {
      * Upstream publishes sets this corpus has no card from — `/sets` has always
      * omitted them — so the profile count is the smaller number, and pinning it
      * to the larger one would be asserting the filter does not exist.
+     *
+     * ~~`toBeLessThan`.~~ At or below: the 2026-12-01 graft from `outbreak`
+     * (`build-card-corpus.ts --released-from`) brought the History Pack 1
+     * Blitz deck printings, and with them every set upstream publishes has a
+     * card here — 124 of 124. The filter still exists; it filters nothing
+     * today, and the next unreleased set upstream adds reopens the gap.
      */
-    expect(SET_PROFILES.size).toBeLessThan(SETS.counts.sets);
+    expect(SET_PROFILES.size).toBeLessThanOrEqual(SETS.counts.sets);
     expect(SET_PROFILES.size).toBeGreaterThan(0);
   });
 });

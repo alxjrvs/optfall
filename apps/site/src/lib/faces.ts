@@ -292,8 +292,9 @@ export function placeholderUrl(
  * KEEPING IT HONEST. `bun run check:face-orientation` re-measures the live
  * store against this list. It is deliberately NOT part of `bun run check` and
  * NOT pre-approved in `.claude/settings.json`, for the reason `check:symbols`
- * is not: it makes one request per face key — 17,098 at ec42d95. Run it after
- * a corpus sync, and after the ingest that fills the store for it.
+ * is not: it makes one request per face key — 17,413 at the 2026-12-01
+ * sync. Run it after a corpus sync, and after the ingest that fills the store
+ * for it.
  *
  * `apps/images/src/face.ts` carries the same list, for the same
  * declares-no-dependencies reason `coldFoilSiblingKey` has a twin there.

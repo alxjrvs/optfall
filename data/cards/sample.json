@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "source": {
     "repository": "the-fab-cube/flesh-and-blood-cards",
     "path": "json/english/card.json",
@@ -36,9 +36,30 @@
     "ll_restricted_affects_full_cycle"
   ],
   "unprinted": [],
+  "released": {
+    "commit": "f30ed316a87721f16cdbf6c4dda539290d362f2d",
+    "committedAt": "2026-11-30T05:00:55Z",
+    "url": "https://raw.githubusercontent.com/the-fab-cube/flesh-and-blood-cards/f30ed316a87721f16cdbf6c4dda539290d362f2d/json/english/card.json",
+    "sha256": "79115ae5c26f1560a9af70a26db8bf5f4e7570be2cdcff3bc46d83bdc302567f",
+    "setsUrl": "https://raw.githubusercontent.com/the-fab-cube/flesh-and-blood-cards/f30ed316a87721f16cdbf6c4dda539290d362f2d/json/english/set.json",
+    "setsSha256": "b17381a95433302385b88ec97fd5b2dbcb0cc8441c1ceb59952efb6534637e77",
+    "sets": [
+      "1HB",
+      "1HD",
+      "1HK",
+      "1HR",
+      "1HT",
+      "1HV",
+      "MPA",
+      "ROS",
+      "SEA"
+    ],
+    "cards": 98,
+    "printings": 417
+  },
   "counts": {
     "cards": 20,
-    "printings": 86,
+    "printings": 90,
     "names": 20
   },
   "cards": [
@@ -292,6 +313,22 @@
           "image_rotation_degrees": 0,
           "tcgplayer_product_id": "225219",
           "tcgplayer_url": "https://www.tcgplayer.com/product/225219?Language=English&Printing=Unlimited+Edition+Rainbow+Foil"
+        },
+        {
+          "unique_id": "NwptkmmwJWcjWckcMmTcB",
+          "id": "MPA134",
+          "set_id": "MPA",
+          "edition": "N",
+          "foiling": "S",
+          "rarity": "C",
+          "expansion_slot": false,
+          "artists": [
+            "Nikolai Maslakov"
+          ],
+          "art_variations": [],
+          "flavor_text": "",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPA134.webp",
+          "image_rotation_degrees": 0
         }
       ]
     },
@@ -2238,37 +2275,38 @@
       ]
     },
     {
-      "unique_id": "9QGbrGqFpTRQrq7WTGmGN",
-      "name": "Nerves of Steel",
-      "color": "Blue",
-      "pitch": "3",
-      "cost": "3",
+      "unique_id": "9QL68DDb9hCqhWWhgnQgR",
+      "name": "Jarl Vetreiði",
+      "color": "",
+      "pitch": "",
+      "cost": "",
       "power": "",
-      "defense": "3",
-      "health": "",
-      "intelligence": "",
+      "defense": "",
+      "health": "40",
+      "intelligence": "4",
       "arcane": "",
       "types": [
+        "Elemental",
         "Guardian",
-        "Action",
-        "Aura"
+        "Hero"
       ],
       "traits": [],
-      "card_keywords": [],
+      "card_keywords": [
+        "Essence of Earth and Ice"
+      ],
       "abilities_and_effects": [],
       "ability_and_effect_keywords": [],
       "granted_keywords": [],
       "removed_keywords": [],
-      "interacts_with_keywords": [
-        "Battleworn",
-        "Temper"
-      ],
-      "functional_text": "When this enters the arena, remove a -1{d} counter from a chest equipment you control.\n\n**Battleworn** and **temper** on equipment you control don't trigger if it defends an attack with 2 or less {p}.\n\nWhen your hero is dealt damage, destroy this.",
-      "type_text": "Guardian Action - Aura",
+      "interacts_with_keywords": [],
+      "functional_text": "Whenever you play an Ice card, create a Frostbite token in an opponent's exposed head, chest, arms, or legs zone.\n\n**Essence of Earth and Ice**",
+      "type_text": "Elemental Guardian Hero",
       "played_horizontally": false,
-      "referenced_cards": [],
+      "referenced_cards": [
+        "GHG6KkBzPkHDnMf7hL7K7"
+      ],
       "legality": {
-        "blitz_legal": true,
+        "blitz_legal": false,
         "cc_legal": true,
         "commoner_legal": false,
         "ll_legal": true,
@@ -2288,70 +2326,134 @@
       },
       "printings": [
         {
-          "unique_id": "nnHBpjpfjG86tDQB9G9k9",
-          "id": "EVR023",
-          "set_id": "EVR",
-          "edition": "F",
-          "foiling": "S",
-          "rarity": "M",
-          "expansion_slot": false,
-          "artists": [
-            "Nikolay Moskvin"
-          ],
-          "art_variations": [],
-          "flavor_text": "",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/EVR023.webp",
-          "image_rotation_degrees": 0,
-          "tcgplayer_product_id": "261334",
-          "tcgplayer_url": "https://www.tcgplayer.com/product/261334?Language=English&Printing=1st+Edition+Normal"
-        },
-        {
-          "unique_id": "fDLpmcdPNrDQ76MCFphfC",
-          "id": "EVR023",
-          "set_id": "EVR",
-          "edition": "F",
+          "unique_id": "HtKkbBn6QWWc8T9KdKqwR",
+          "id": "AJV001",
+          "set_id": "AJV",
+          "edition": "N",
           "foiling": "R",
           "rarity": "M",
           "expansion_slot": false,
           "artists": [
-            "Nikolay Moskvin"
+            "Federico Musetti"
           ],
           "art_variations": [],
           "flavor_text": "",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/EVR023-RF.webp",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/AJV001-RF.webp",
+          "image_rotation_degrees": 0
+        },
+        {
+          "unique_id": "9zQDNKTzhjQ7PnckgFjhB",
+          "id": "GEM076",
+          "set_id": "GEM",
+          "edition": "N",
+          "foiling": "S",
+          "rarity": "P",
+          "expansion_slot": false,
+          "artists": [
+            "Federico Musetti"
+          ],
+          "art_variations": [],
+          "flavor_text": "",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/GEM076.webp",
+          "image_rotation_degrees": 0
+        },
+        {
+          "unique_id": "t8tntqfjrbbmCRdPnWGBL",
+          "id": "MPG000",
+          "set_id": "MPG",
+          "edition": "N",
+          "foiling": "C",
+          "rarity": "V",
+          "expansion_slot": false,
+          "artists": [
+            "Federico Musetti"
+          ],
+          "art_variations": [],
+          "flavor_text": "",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPG000-MV.webp",
           "image_rotation_degrees": 0,
-          "tcgplayer_product_id": "261334",
-          "tcgplayer_url": "https://www.tcgplayer.com/product/261334?Language=English&Printing=1st+Edition+Rainbow+Foil"
+          "double_sided_card_info": [
+            {
+              "other_face_unique_id": "BP8fmRKM7kk7Wqpdtcz9G",
+              "is_front": true,
+              "is_DFC": false
+            }
+          ],
+          "tcgplayer_product_id": "650308",
+          "tcgplayer_url": "https://www.tcgplayer.com/product/650308?Language=English&Printing=Cold+Foil"
+        },
+        {
+          "unique_id": "BP8fmRKM7kk7Wqpdtcz9G",
+          "id": "MPG000",
+          "set_id": "MPG",
+          "edition": "N",
+          "foiling": "C",
+          "rarity": "V",
+          "expansion_slot": false,
+          "artists": [
+            "Federico Musetti"
+          ],
+          "art_variations": [
+            "FA"
+          ],
+          "flavor_text": "",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPG000-MV_BACK.webp",
+          "image_rotation_degrees": 0,
+          "double_sided_card_info": [
+            {
+              "other_face_unique_id": "BP8fmRKM7kk7Wqpdtcz9G",
+              "is_front": false,
+              "is_DFC": false
+            }
+          ],
+          "tcgplayer_product_id": "650308",
+          "tcgplayer_url": "https://www.tcgplayer.com/product/650308?Language=English&Printing=Cold+Foil"
+        },
+        {
+          "unique_id": "KCGG9pCcBMzmWDWjmbNJ8",
+          "id": "WIN041",
+          "set_id": "WIN",
+          "edition": "N",
+          "foiling": "C",
+          "rarity": "P",
+          "expansion_slot": false,
+          "artists": [
+            "Federico Musetti"
+          ],
+          "art_variations": [],
+          "flavor_text": "",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/WIN041-CF.webp",
+          "image_rotation_degrees": 0
         }
       ]
     },
     {
-      "unique_id": "BRdKgPG6pJk8pGT7CWCpB",
-      "name": "Comet Collision",
+      "unique_id": "bRdLNzkL7pJQrQJMDgNqk",
+      "name": "Scrap Compactor",
       "color": "Red",
       "pitch": "1",
       "cost": "0",
-      "power": "",
+      "power": "3",
       "defense": "3",
       "health": "",
       "intelligence": "",
-      "arcane": "3",
+      "arcane": "",
       "types": [
-        "Lightning",
-        "Wizard",
-        "Action"
+        "Mechanologist",
+        "Action",
+        "Attack"
       ],
       "traits": [],
       "card_keywords": [
-        "Starfall"
+        "Scrap"
       ],
       "abilities_and_effects": [],
       "ability_and_effect_keywords": [],
       "granted_keywords": [],
       "removed_keywords": [],
       "interacts_with_keywords": [],
-      "functional_text": "Deal 3 arcane damage to any target.\n\n**Starfall** - If an instant card has been put into your graveyard this turn, instead deal 4 arcane damage.",
-      "type_text": "Lightning Wizard Action",
+      "functional_text": "**Scrap**\n\nWhen this attacks, if it **scrapped** a card, you may play your next Evo this turn as though it were an instant.",
+      "type_text": "Mechanologist Action - Attack",
       "played_horizontally": false,
       "referenced_cards": [],
       "legality": {
@@ -2375,40 +2477,40 @@
       },
       "printings": [
         {
-          "unique_id": "dpPgTNDqgj8gHckztM7gp",
-          "id": "OMN109",
-          "set_id": "OMN",
+          "unique_id": "kw6KWPWtTTr7dT9tmTqrw",
+          "id": "EVO129",
+          "set_id": "EVO",
           "edition": "N",
           "foiling": "S",
           "rarity": "C",
           "expansion_slot": false,
           "artists": [
-            "Dzulfikar Aliy"
+            "Yugin Maffioli"
           ],
           "art_variations": [],
           "flavor_text": "",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OMN109.webp",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/EVO129.webp",
           "image_rotation_degrees": 0,
-          "tcgplayer_product_id": "695183",
-          "tcgplayer_url": "https://www.tcgplayer.com/product/695183?Language=English&Printing=Normal"
+          "tcgplayer_product_id": "518339",
+          "tcgplayer_url": "https://www.tcgplayer.com/product/518339?Language=English&Printing=Normal"
         },
         {
-          "unique_id": "dWKhjRKt76jN6FgPTpntm",
-          "id": "OMN109",
-          "set_id": "OMN",
+          "unique_id": "WFJHJhjcN8LPNzGFfzKwC",
+          "id": "EVO129",
+          "set_id": "EVO",
           "edition": "N",
           "foiling": "R",
           "rarity": "C",
           "expansion_slot": false,
           "artists": [
-            "Dzulfikar Aliy"
+            "Yugin Maffioli"
           ],
           "art_variations": [],
           "flavor_text": "",
-          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OMN109-RF.webp",
+          "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/EVO129-RF.webp",
           "image_rotation_degrees": 0,
-          "tcgplayer_product_id": "695183",
-          "tcgplayer_url": "https://www.tcgplayer.com/product/695183?Language=English&Printing=Rainbow+Foil"
+          "tcgplayer_product_id": "518339",
+          "tcgplayer_url": "https://www.tcgplayer.com/product/518339?Language=English&Printing=Rainbow+Foil"
         }
       ]
     },
