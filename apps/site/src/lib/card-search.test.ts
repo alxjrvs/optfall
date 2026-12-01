@@ -14,7 +14,7 @@
  * **The filters read the column they claim to read.** `legal:cc` resolves a
  * format alias to a *positional* index into a bitmask vector, which is the kind
  * of thing that keeps working and starts being wrong. So the counts are pinned
- * against the same anchors `cards.test.ts` pins the derivation on: 51 banned in
+ * against the same anchors `cards.test.ts` pins the derivation on: 44 banned in
  * Classic Constructed, 20 restricted in Living Legend, 2 banned in Ultimate Pit
  * Fight, and — the one that matters — zero cards legal in Ultimate Pit Fight,
  * because that format publishes no legal flag and Optfall does not have an
@@ -225,8 +225,8 @@ describe("legality filters read the format they name", () => {
    *
    * A player calls the red, yellow and blue versions of a card one card, so a
    * result row stands for a card and `total` counts rows a reader can click.
-   * The corpus carries 51 Classic-Constructed-banned *entries*; those are 35
-   * distinct cards, because 16 of them are pitch versions sharing a name.
+   * The corpus carries 44 Classic-Constructed-banned *entries*; those are 31
+   * distinct cards, because 13 of them are pitch versions sharing a name.
    *
    * Both numbers are true and they answer different questions. The one a
    * search reports has to be the one that matches what it displays, or the
@@ -235,18 +235,18 @@ describe("legality filters read the format they name", () => {
    * The per-version truth is not lost — see the `matchedVersions` tests below,
    * which cover the four cards whose ban DIFFERS between versions.
    */
-  test("banned:cc is the 35 cards behind the corpus's 51 banned entries", () => {
-    expect(total("banned:cc")).toBe(35);
-    expect(total("banned:classic-constructed")).toBe(35);
+  test("banned:cc is the 31 cards behind the corpus's 44 banned entries", () => {
+    expect(total("banned:cc")).toBe(31);
+    expect(total("banned:classic-constructed")).toBe(31);
     expect(total("banned:blitz")).toBe(29);
     expect(total("banned:ll")).toBe(5);
     expect(total("banned:commoner")).toBe(8);
-    expect(total("banned:silver-age")).toBe(45);
+    expect(total("banned:silver-age")).toBe(49);
     expect(total("banned:upf")).toBe(2);
   });
 
   test("legal:cc is the pool minus every excluded card", () => {
-    expect(total("legal:cc")).toBe(3122);
+    expect(total("legal:cc")).toBe(3114);
     expect(total("legal:blitz")).toBe(3164);
     expect(total("legal:commoner")).toBe(1485);
   });
@@ -614,7 +614,7 @@ describe("ranking", () => {
   test("the reported total is the true total, not the page size", () => {
     const outcome = searchCards(index, "legal:cc", 10);
     expect(outcome.results).toHaveLength(10);
-    expect(outcome.total).toBe(3122);
+    expect(outcome.total).toBe(3114);
   });
 
   test("an empty query returns nothing rather than everything", () => {

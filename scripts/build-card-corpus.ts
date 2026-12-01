@@ -257,15 +257,15 @@ const PRINTING_FIELDS = [
  * `*_legal` and `*_banned` are **not** complements upstream, and reading the
  * first one alone is how a card database ships wrong verdicts. In this commit:
  *
- *   cc_legal && cc_banned          51   (every cc_banned card is also cc_legal)
- *   cc_legal && cc_living_legend   42
+ *   cc_legal && cc_banned          44   (every cc_banned card is also cc_legal)
+ *   cc_legal && cc_living_legend   54
  *   cc_banned && !cc_legal          0
  *   blitz_legal && blitz_banned    45
  *   ll_legal && ll_banned           5
  *   ll_restricted && ll_legal      20
  *
  * So `cc_legal` means "in the Classic Constructed card pool", not "you may play
- * it": a consumer that renders `cc_legal` as a Legal pill marks all 51 banned
+ * it": a consumer that renders `cc_legal` as a Legal pill marks all 44 banned
  * cards legal. `README.md` names the commercially-backed alternative shipping
  * "incorrect banned flags on legal cards" as the reason this project exists,
  * and this is the exact shape of that bug. A verdict is
