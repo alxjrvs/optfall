@@ -1,5 +1,5 @@
 /**
- * The card corpus, shaped once for the 17,100 pages that serve it.
+ * The card corpus, shaped once for the 17,415 pages that serve it.
  *
  * `docs/ROADMAP.md` Phase 2: the card layer — search, card pages, printings —
  * **is the product**, and `docs/DESIGN.md` keeps Scryfall's **"Every view is a
@@ -162,7 +162,7 @@ export interface CardPrinting {
   }[];
   /**
    * TCGplayer's product identifier and storefront URL, carried verbatim from
-   * upstream. Absent on 1,180 of 17,318 printings — promos and organised play,
+   * upstream. Absent on 1,435 of 17,735 printings — promos and organised play,
    * where no product was ever listed — so both are optional and a consumer must
    * treat their absence as "upstream published none", never as an error.
    *
@@ -203,7 +203,12 @@ export interface Card {
   /** The printed type line — "Illusionist Action - Aura". */
   readonly type_text: string;
   readonly played_horizontally: boolean;
-  /** Card `unique_id`s this card names. Verified: all 2,782 resolve. */
+  /**
+   * Card `unique_id`s this card names. ~~Verified: all 2,782 resolve.~~ At the
+   * 2026-12-01 sync, 3,093 of 3,096 resolve. The three that do not are Triple
+   * Blind (MPA, grafted by `--released-from`) naming Mortimer, Living Virus,
+   * who is still an Outbreak spoiler; they resolve when Outbreak releases.
+   */
   readonly referenced_cards: readonly string[];
   readonly legality: CardLegality;
   readonly printings: readonly CardPrinting[];
@@ -278,7 +283,7 @@ export function slugify(name: string): string {
  * How a card whose name is shared is told apart in the URL.
  *
  * **Why pitch, and not colour.** Both would work today, and pitch is the one
- * that is *guaranteed* to work: name + pitch is unique across all 5,218 cards
+ * that is *guaranteed* to work: name + pitch is unique across all 5,316 cards
  * in this corpus (measured: zero collisions), whereas colour is a separate
  * upstream field that already disagrees with pitch on one card — Goldfin
  * Harpoon carries `color: "Yellow"` with an empty `pitch`. Disambiguating on a
@@ -571,7 +576,7 @@ export interface FormatVerdict {
   /**
    * True when the format publishes no legality flag and no exclusion flag is
    * set, so Optfall knows nothing about this card in this format. Today this is
-   * Ultimate Pit Fight on 5,216 of 5,218 cards.
+   * Ultimate Pit Fight on 5,314 of 5,316 cards.
    */
   readonly unknown: boolean;
   /** Set when `ll_restricted_affects_full_cycle` is true on this card. */
@@ -829,7 +834,7 @@ export interface CardPage {
   readonly references: readonly CardLink[];
   /** Cards that name this one — derived, since upstream's inverse was dropped. */
   readonly referencedBy: readonly CardLink[];
-  /** 1-based position in corpus order, for "N of 5,218". */
+  /** 1-based position in corpus order, for "N of 5,316". */
   readonly ordinal: number;
 }
 
@@ -1007,7 +1012,7 @@ const CARD_BY_PRINTING_ID: ReadonlyMap<string, Card> = (() => {
  * from moving the scheme, so it is deliberately not made here.
  *
  * A CARD WITH NO ADDRESSABLE FACE THROWS rather than returning a fallback path.
- * Measured: all 5,218 cards publish at least one image, so this cannot fire
+ * Measured: all 5,316 cards publish at least one image, so this cannot fire
  * today. The three upstream records with no printing at all never reach it:
  * the corpus build withholds them and names them in the envelope's
  * `unprinted`. If a resync lands a card that has printings and publishes no
@@ -1314,11 +1319,11 @@ export interface CardRoute {
  * the addressable unit" means. The previous scheme deliberately skipped face 0 —
  * `/card/<slug>` already showed it, so a second URL for it would have been
  * 4,941 duplicates — and that argument dies with the page it was defending.
- * 17,100 routes rather than 11,882, and the card's own address is now simply
+ * 17,415 routes rather than 12,099, and the card's own address is now simply
  * the first of them.
  *
- * IT IS A FACE, NOT A PRINTING ROW. `facesOf` collapses the 17,318 rows onto
- * 17,100 distinct arts, because rows that share one picture — Regular and
+ * IT IS A FACE, NOT A PRINTING ROW. `facesOf` collapses the 17,735 rows onto
+ * 17,415 distinct arts, because rows that share one picture — Regular and
  * Rainbow Foil in one set, wherever upstream publishes a single image for
  * both — would be several URLs rendering one page, the definition of a
  * duplicate. (11,378 from 16,502 until upstream 01fc934 gave most foils their

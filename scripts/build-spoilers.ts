@@ -32,9 +32,21 @@
  *      — either no release date at all, or one after the commit.
  *
  * The first clause is how a spoiler leaves this page: the next corpus sync
- * carries the card and it drops out here on the following run. The second
- * keeps out cards that are merely newer than our corpus pin — a card from a set
- * already on shelves is a corpus sync waiting to happen, not a spoiler. It is
+ * carries the card and it drops out here on the following run.
+ *
+ * AND IT IS THE ONLY WAY ONE LEAVES. Clause 2 decides what may JOIN this page,
+ * not what stays on it. A card the previous file listed keeps the printings it
+ * was listed with, released or not, until the corpus carries the card. Without
+ * that, a set that releases before its cards reach the corpus is on neither
+ * page: on 2026-11-30 Mastery Pack Assassin, on shelves since 11-14 but
+ * upstream only on the `outbreak` branch, would have dropped all 98 of its
+ * spoilers here with nowhere to go. Jrvs's rule: nothing vanishes, it migrates.
+ * `build-card-corpus.ts --released-from` is the other half — it carries a
+ * released card from whichever branch has it.
+ *
+ * The second clause keeps out cards that are merely newer than our corpus
+ * pin — a card from a set already on shelves is a corpus sync waiting to
+ * happen, not a spoiler. It is
  * judged against the COMMIT's date rather than today's so that two runs against
  * the same upstream commits produce the same bytes, the same rule
  * `build-card-corpus.ts` follows for the same reason: a non-empty diff should
@@ -350,12 +362,25 @@ const released = new Set(corpus.cards.map((card) => card.unique_id));
 
 /** `added` from the previous run, by unique_id. See the header. */
 const carried = new Map<string, string>();
+/**
+ * `set_id|id` of every printing the previous run listed, by card unique_id —
+ * what keeps a listed card here until the corpus has it. See the header.
+ */
+const listed = new Map<string, ReadonlySet<string>>();
 try {
   const previous = (await Bun.file(OUT_FILE).json()) as {
-    readonly cards?: readonly { unique_id: string; added?: string }[];
+    readonly cards?: readonly {
+      unique_id: string;
+      added?: string;
+      printings?: readonly { set_id: string; id: string }[];
+    }[];
   };
   for (const card of previous.cards ?? []) {
     if (typeof card.added === "string") carried.set(card.unique_id, card.added);
+    listed.set(
+      card.unique_id,
+      new Set((card.printings ?? []).map((p) => `${p.set_id}|${p.id}`)),
+    );
   }
 } catch {
   /* No previous file: every card walks the history once. */
@@ -393,12 +418,14 @@ for (const { branch, commit } of spoilerBranches()) {
     if (released.has(id)) continue;
 
     const where = `${branch} card ${id}`;
+    const wasListed = listed.get(id);
     const seen = new Set<string>();
     const printings: SpoilerPrinting[] = [];
     for (const printing of records(card["printings"], where)) {
       const setId = text(printing, "set_id", where);
       const number = text(printing, "id", where);
-      if (!unreleased(setId) || seen.has(number)) continue;
+      const stays = wasListed?.has(`${setId}|${number}`) === true;
+      if ((!unreleased(setId) && !stays) || seen.has(number)) continue;
       seen.add(number);
       printings.push({
         id: number,

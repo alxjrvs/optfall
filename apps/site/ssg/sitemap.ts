@@ -27,7 +27,7 @@
  * `<link rel="canonical">` — so the sitemap is assembled from what was actually
  * written, the same way `check-disclaimer.ts` reads output rather than trusting
  * a parallel code path. A page whose canonical points elsewhere is left out by
- * construction, which matters here more than usual: 11,882 of those pages are
+ * construction, which matters here more than usual: 12,099 of those pages are
  * alternate printings that canonical to their card's default. Listing them
  * would contradict the canonical in the same breath as publishing it.
  */

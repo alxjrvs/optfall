@@ -10,7 +10,7 @@
 
 import { describe, expect, test } from "bun:test";
 
-import { FACE_HOST } from "../../src/lib/faces";
+import { FACE_HOST, placeholderUrl } from "../../src/lib/faces";
 import { namesIn, SPOILER_GROUPS, SPOILER_PAGES } from "../../src/lib/spoilers";
 import { routes } from "../routes";
 
@@ -66,9 +66,24 @@ describe("/spoilers", () => {
       ...markup.matchAll(/of-card-face__frame"><img src="([^"]+)"/g),
     ].map((match) => match[1] ?? "");
     expect(sources.length).toBeGreaterThan(0);
+    /*
+     * A spoiler upstream publishes with no art has no face key, and its cell
+     * draws the NO IMAGE placeholder, which is also our host — the same
+     * fallback `spoiler-card.page.tsx` uses. It is allowed only while some
+     * spoiler really has no art: HER176 Azalea, Ace of Spades, from
+     * 2026-11-30, whose upstream `image_url` is null.
+     */
+    const placeholder = placeholderUrl("portrait");
     expect(
-      sources.filter((src) => !src.startsWith(`${FACE_HOST}/normal/spoiler-`)),
+      sources.filter(
+        (src) =>
+          !src.startsWith(`${FACE_HOST}/normal/spoiler-`) &&
+          src !== placeholder,
+      ),
     ).toEqual([]);
+    expect(sources.includes(placeholder)).toBe(
+      SPOILER_PAGES.some((spoiler) => spoiler.faceKey === null),
+    );
   });
 
   test("gives no spoiled card a card-page link", () => {

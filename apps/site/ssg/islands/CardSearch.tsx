@@ -370,7 +370,7 @@ export function CardSearch({
    *
    * `LLM_STATEMENT.md`'s rule — where Optfall does not know something it says
    * so — is the whole of this distinction. The empty-result copy names a
-   * number — "Nothing in the 5,218 cards matches" —
+   * number — "Nothing in the 5,316 cards matches" —
    * so rendering it while the index is in flight is not a vague inaccuracy, it
    * is a specific claim about a corpus that has not been read yet.
    */

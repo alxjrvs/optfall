@@ -185,7 +185,7 @@ deliberate.** A `Bash(bun run check:*)` wildcard reads as "the safe local
 checks" and is not: it also covers `check:symbols`, which re-fetches every game
 symbol from `rules.fabtcg.com`; `check:repo-settings`, which makes authenticated
 `gh api` calls against the live repository; and `check:face-orientation`, which
-makes **17,098 ranged requests against the live face host**. None is a loop
+makes **17,413 ranged requests against the live face host**. None is a loop
 command, and none should run without someone deciding to run it.
 
 This section said "the two that are not" until 2026-09-01 and named only the

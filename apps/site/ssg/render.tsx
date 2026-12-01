@@ -30,7 +30,7 @@ import type {
  * `/card/[slug]` + `{ slug: "head-jab" }` → `/card/head-jab`.
  *
  * A MISSING PARAMETER THROWS rather than rendering `/card/undefined`. This is
- * the failure that is invisible in a build log and obvious in production: 17,100
+ * the failure that is invisible in a build log and obvious in production: 17,415
  * pages emitted, one of them at a URL nobody meant, linked from nothing and
  * found by a crawler.
  */

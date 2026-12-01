@@ -45,7 +45,7 @@ export interface RouteContext<Params, Props> {
  * THE HEAD IS DATA, NOT MARKUP, and that is worth defending. Every one of
  * these fields is asserted somewhere — `check-disclaimer.ts` reads the built
  * HTML, `cards.ts` composes titles and descriptions beside the data so the two
- * cannot drift, and the canonical rules for 11,882 printing pages are a page of
+ * cannot drift, and the canonical rules for 12,099 printing pages are a page of
  * reasoning in `pages/card.page.tsx`. A page that could emit arbitrary `<head>`
  * markup could emit two canonicals, or none, and nothing would say so.
  * Returning fields means the document shell is the only thing that writes them,
