@@ -3,11 +3,11 @@
   "source": {
     "repository": "the-fab-cube/flesh-and-blood-cards",
     "path": "json/english/card.json",
-    "commit": "fc9942d811f6a35210919e9c58eb237e21e7d054",
-    "committedAt": "2026-11-30T03:17:52Z",
-    "url": "https://raw.githubusercontent.com/the-fab-cube/flesh-and-blood-cards/fc9942d811f6a35210919e9c58eb237e21e7d054/json/english/card.json",
-    "bytes": 24563844,
-    "sha256": "f521745c2d00dba8fa6a5cce77bdb7ecb017f6a6c7dc2cb6dbb0ef3b6b227b60"
+    "commit": "3568a0c3d694c78b27672e9692923d29e3fb5f7e",
+    "committedAt": "2026-11-30T05:00:47Z",
+    "url": "https://raw.githubusercontent.com/the-fab-cube/flesh-and-blood-cards/3568a0c3d694c78b27672e9692923d29e3fb5f7e/json/english/card.json",
+    "bytes": 24564384,
+    "sha256": "887284753e179b224cb0197544a0fc52b0ba5e7ba9484c96aee392e16e4e613d"
   },
   "rights": "Card names, card text and card images are the property of Legend Story Studios. Optfall is in no way affiliated with Legend Story Studios. This dataset displays that content under LSS's third-party application policy and does not relicense it. Only Optfall's structural work over the dataset — the field selection, the upstream pin and this envelope — is openly licensed. The upstream compilation is https://github.com/the-fab-cube/flesh-and-blood-cards, which publishes no licence of its own.",
   "sample": {

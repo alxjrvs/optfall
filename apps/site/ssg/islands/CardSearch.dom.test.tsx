@@ -372,10 +372,10 @@ describe("the island drives the field the shell renders", () => {
 
     expect(window.location.search).toBe("?q=banned%3Acc");
     expect(field.value).toBe("banned:cc");
-    /* AND THE RESULTS ARE THE NEW QUERY'S. `banned:cc` is 35 cards; the empty
+    /* AND THE RESULTS ARE THE NEW QUERY'S. `banned:cc` is 31 cards; the empty
        query this bug fell back to is the whole browse. Without this line the
        regression is invisible here — measured, by reintroducing it. */
-    expect(shown()).toBe("35 cards match.");
+    expect(shown()).toBe("31 cards match.");
 
     await act(async () => root.unmount());
   });
@@ -401,7 +401,7 @@ describe("the island drives the field the shell renders", () => {
     expect(window.location.search).toBe("?q=banned%3Acc");
     /* The rows came back with the address, rather than the address moving on
        its own — `popstate` has to re-rank, not just rewrite the bar. */
-    expect(shown()).toBe("35 cards match.");
+    expect(shown()).toBe("31 cards match.");
     expect(field.value).toBe("banned:cc");
 
     await act(async () => root.unmount());

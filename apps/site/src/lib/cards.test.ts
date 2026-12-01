@@ -11,9 +11,9 @@
  * reintroduced exactly the incumbent failure and gone green.
  *
  * THE TRAP IT GUARDS. Upstream's `cc_legal` does NOT mean "you may play it" —
- * it means "in the Classic Constructed card pool", and it is `true` on all 51
+ * it means "in the Classic Constructed card pool", and it is `true` on all 44
  * `cc_banned` cards. A surface that reads the legal flag first, or reads it *as
- * well*, marks all 51 banned cards Legal. That is not a hypothetical: it is the
+ * well*, marks all 44 banned cards Legal. That is not a hypothetical: it is the
  * shape of the incumbent bug, and it is one `if` away at all times.
  *
  * WHAT THE NUMBERS IN HERE ARE. Every count is a **regression anchor measured
@@ -174,23 +174,23 @@ describe("the pinned corpus", () => {
     // Asserted against the corpus's own envelope as well as against literals,
     // so "the derivation drifted" and "the corpus changed" fail differently.
     const published = CORPUS.counts.legality;
-    expect(published["cc_banned"]).toBe(51);
+    expect(published["cc_banned"]).toBe(44);
     expect(published["blitz_banned"]).toBe(45);
     expect(published["ll_banned"]).toBe(5);
     expect(published["commoner_banned"]).toBe(10);
-    expect(published["silver_age_banned"]).toBe(87);
+    expect(published["silver_age_banned"]).toBe(90);
     expect(published["upf_banned"]).toBe(2);
-    expect(published["cc_living_legend"]).toBe(42);
+    expect(published["cc_living_legend"]).toBe(54);
     expect(published["blitz_living_legend"]).toBe(21);
     expect(published["ll_restricted"]).toBe(20);
 
-    expect(cardsWithFlag("cc_banned").length).toBe(51);
+    expect(cardsWithFlag("cc_banned").length).toBe(44);
     expect(cardsWithFlag("blitz_banned").length).toBe(45);
     expect(cardsWithFlag("ll_banned").length).toBe(5);
     expect(cardsWithFlag("commoner_banned").length).toBe(10);
-    expect(cardsWithFlag("silver_age_banned").length).toBe(87);
+    expect(cardsWithFlag("silver_age_banned").length).toBe(90);
     expect(cardsWithFlag("upf_banned").length).toBe(2);
-    expect(cardsWithFlag("cc_living_legend").length).toBe(42);
+    expect(cardsWithFlag("cc_living_legend").length).toBe(54);
     expect(cardsWithFlag("blitz_living_legend").length).toBe(21);
     expect(cardsWithFlag("ll_restricted").length).toBe(20);
   });
@@ -203,7 +203,7 @@ describe("the pinned corpus", () => {
 describe("exclusions are read before the legal flag", () => {
   test("every cc_banned card is Banned, and not one of them is Legal", () => {
     const banned = cardsWithFlag("cc_banned");
-    expect(banned.length).toBe(51);
+    expect(banned.length).toBe(44);
 
     for (const card of banned) {
       const tones = tonesFor(card, "classic-constructed");
@@ -212,14 +212,14 @@ describe("exclusions are read before the legal flag", () => {
     }
   });
 
-  test("all 51 of them are ALSO cc_legal upstream — which is the whole trap", () => {
+  test("all 44 of them are ALSO cc_legal upstream — which is the whole trap", () => {
     // If this ever stops being true the trap has gone away and the assertion
     // above stops proving anything, so the premise is pinned too.
     const banned = cardsWithFlag("cc_banned");
     const alsoLegal = banned.filter(
       (card) => card.legality["cc_legal"] === true,
     );
-    expect(alsoLegal.length).toBe(51);
+    expect(alsoLegal.length).toBe(44);
   });
 
   test("no card anywhere derives Legal alongside an exclusion", () => {
@@ -281,13 +281,16 @@ describe("more than one state can be true at once, and none is discarded", () =>
     expect(verdict.states[1]?.since).toBe("2023-07-07");
   });
 
-  test("it is the only card in the corpus carrying two states in one format", () => {
+  test("only it and Volzar carry two states in one format", () => {
     const multiple = CARD_PAGES.flatMap((page) =>
       page.verdicts
         .filter((verdict) => verdict.states.length > 1)
         .map((verdict) => `${page.card.name} · ${verdict.format.name}`),
     );
-    expect(multiple).toEqual(["Winter's Wail · Classic Constructed"]);
+    expect(multiple).toEqual([
+      "Volzar, the Lightning Rod · Classic Constructed",
+      "Winter's Wail · Classic Constructed",
+    ]);
   });
 
   test("every card in every format has at least one state, or is unknown", () => {
@@ -388,14 +391,14 @@ describe("the derived tone census", () => {
       return counts;
     };
 
-    // Classic Constructed: 5,070 cards are `cc_legal`, of which 51 are banned
-    // and 42 are Living Legend, with Winter's Wail in both — so 5,070 − 92 =
-    // 4,978 render Legal. That arithmetic is the whole point of the file.
+    // Classic Constructed: 5,070 cards are `cc_legal`, of which 44 are banned
+    // and 54 are Living Legend, with Winter's Wail and Volzar in both — so
+    // 5,070 − 96 = 4,974 render Legal. That arithmetic is the whole point of the file.
     expect(census("classic-constructed")).toEqual({
-      legal: 4978,
+      legal: 4974,
       "not-in-format": 148,
-      banned: 51,
-      "living-legend": 42,
+      banned: 44,
+      "living-legend": 54,
     });
     expect(census("blitz")).toEqual({
       legal: 5024,
@@ -415,9 +418,9 @@ describe("the derived tone census", () => {
       banned: 10,
     });
     expect(census("silver-age")).toEqual({
-      legal: 4000,
+      legal: 3997,
       "not-in-format": 1131,
-      banned: 87,
+      banned: 90,
     });
     expect(census("ultimate-pit-fight")).toEqual({ banned: 2 });
   });

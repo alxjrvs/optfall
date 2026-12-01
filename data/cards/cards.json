@@ -3,11 +3,11 @@
   "source": {
     "repository": "the-fab-cube/flesh-and-blood-cards",
     "path": "json/english/card.json",
-    "commit": "fc9942d811f6a35210919e9c58eb237e21e7d054",
-    "committedAt": "2026-11-30T03:17:52Z",
-    "url": "https://raw.githubusercontent.com/the-fab-cube/flesh-and-blood-cards/fc9942d811f6a35210919e9c58eb237e21e7d054/json/english/card.json",
-    "bytes": 24563844,
-    "sha256": "f521745c2d00dba8fa6a5cce77bdb7ecb017f6a6c7dc2cb6dbb0ef3b6b227b60"
+    "commit": "3568a0c3d694c78b27672e9692923d29e3fb5f7e",
+    "committedAt": "2026-11-30T05:00:47Z",
+    "url": "https://raw.githubusercontent.com/the-fab-cube/flesh-and-blood-cards/3568a0c3d694c78b27672e9692923d29e3fb5f7e/json/english/card.json",
+    "bytes": 24564384,
+    "sha256": "887284753e179b224cb0197544a0fc52b0ba5e7ba9484c96aee392e16e4e613d"
   },
   "rights": "Card names, card text and card images are the property of Legend Story Studios. Optfall is in no way affiliated with Legend Story Studios. This dataset displays that content under LSS's third-party application policy and does not relicense it. Only Optfall's structural work over the dataset — the field selection, the upstream pin and this envelope — is openly licensed. The upstream compilation is https://github.com/the-fab-cube/flesh-and-blood-cards, which publishes no licence of its own.",
   "legalityFlags": [
@@ -42,12 +42,12 @@
       "ll_legal": 5070,
       "silver_age_legal": 4087,
       "blitz_living_legend": 21,
-      "cc_living_legend": 42,
+      "cc_living_legend": 54,
       "blitz_banned": 45,
-      "cc_banned": 51,
+      "cc_banned": 44,
       "commoner_banned": 10,
       "ll_banned": 5,
-      "silver_age_banned": 87,
+      "silver_age_banned": 90,
       "upf_banned": 2,
       "blitz_suspended": 0,
       "cc_suspended": 0,
@@ -15887,7 +15887,7 @@
         "ll_legal": true,
         "silver_age_legal": false,
         "blitz_living_legend": false,
-        "cc_living_legend": false,
+        "cc_living_legend": true,
         "blitz_banned": false,
         "cc_banned": false,
         "commoner_banned": false,
@@ -15897,7 +15897,8 @@
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "cc_living_legend_start": "2026-10-23T00:00:00.000Z"
       },
       "printings": [
         {
@@ -48107,12 +48108,13 @@
         "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": false,
+        "silver_age_banned": true,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "silver_age_banned_start": "2026-12-07T00:00:00.000Z"
       },
       "printings": [
         {
@@ -48212,12 +48214,13 @@
         "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": false,
+        "silver_age_banned": true,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "silver_age_banned_start": "2026-12-07T00:00:00.000Z"
       },
       "printings": [
         {
@@ -48389,12 +48392,13 @@
         "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": false,
+        "silver_age_banned": true,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "silver_age_banned_start": "2026-12-07T00:00:00.000Z"
       },
       "printings": [
         {
@@ -65949,7 +65953,7 @@
         "blitz_living_legend": false,
         "cc_living_legend": false,
         "blitz_banned": true,
-        "cc_banned": true,
+        "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
         "silver_age_banned": true,
@@ -65960,7 +65964,6 @@
         "ll_restricted": true,
         "ll_restricted_affects_full_cycle": true,
         "blitz_banned_start": "2024-09-09T00:00:00.000Z",
-        "cc_banned_start": "2024-07-08T00:00:00.000Z",
         "silver_age_banned_start": "2025-10-19T00:00:00.000Z",
         "ll_restricted_start": "2024-09-09T00:00:00.000Z"
       },
@@ -66052,10 +66055,10 @@
         "blitz_living_legend": false,
         "cc_living_legend": false,
         "blitz_banned": true,
-        "cc_banned": true,
+        "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": true,
+        "silver_age_banned": false,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
@@ -66063,8 +66066,6 @@
         "ll_restricted": true,
         "ll_restricted_affects_full_cycle": true,
         "blitz_banned_start": "2024-09-09T00:00:00.000Z",
-        "cc_banned_start": "2024-07-08T00:00:00.000Z",
-        "silver_age_banned_start": "2025-10-19T00:00:00.000Z",
         "ll_restricted_start": "2024-09-09T00:00:00.000Z"
       },
       "printings": [
@@ -90013,7 +90014,7 @@
         "blitz_living_legend": false,
         "cc_living_legend": false,
         "blitz_banned": false,
-        "cc_banned": true,
+        "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
         "silver_age_banned": false,
@@ -90021,8 +90022,7 @@
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false,
-        "cc_banned_start": "2025-12-15T00:00:00.000Z"
+        "ll_restricted": false
       },
       "printings": [
         {
@@ -94530,7 +94530,7 @@
         "ll_legal": true,
         "silver_age_legal": false,
         "blitz_living_legend": false,
-        "cc_living_legend": false,
+        "cc_living_legend": true,
         "blitz_banned": false,
         "cc_banned": false,
         "commoner_banned": false,
@@ -94540,7 +94540,8 @@
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "cc_living_legend_start": "2026-10-30T00:00:00.000Z"
       },
       "printings": [
         {
@@ -94708,7 +94709,7 @@
         "ll_legal": true,
         "silver_age_legal": true,
         "blitz_living_legend": false,
-        "cc_living_legend": false,
+        "cc_living_legend": true,
         "blitz_banned": false,
         "cc_banned": false,
         "commoner_banned": false,
@@ -94718,7 +94719,8 @@
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "cc_living_legend_start": "2026-10-16T00:00:00.000Z"
       },
       "printings": [
         {
@@ -129647,7 +129649,7 @@
         "ll_legal": true,
         "silver_age_legal": false,
         "blitz_living_legend": false,
-        "cc_living_legend": false,
+        "cc_living_legend": true,
         "blitz_banned": false,
         "cc_banned": false,
         "commoner_banned": false,
@@ -129657,7 +129659,8 @@
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "cc_living_legend_start": "2026-10-16T00:00:00.000Z"
       },
       "printings": [
         {
@@ -135646,15 +135649,17 @@
         "blitz_living_legend": false,
         "cc_living_legend": false,
         "blitz_banned": false,
-        "cc_banned": false,
+        "cc_banned": true,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": false,
+        "silver_age_banned": true,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "cc_banned_start": "2026-12-07T00:00:00.000Z",
+        "silver_age_banned_start": "2026-12-07T00:00:00.000Z"
       },
       "printings": [
         {
@@ -161831,14 +161836,13 @@
         "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": true,
+        "silver_age_banned": false,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
         "ll_restricted": true,
         "ll_restricted_affects_full_cycle": true,
-        "silver_age_banned_start": "2025-10-19T00:00:00.000Z",
         "ll_restricted_start": "2025-03-04T00:00:00.000Z"
       },
       "printings": [
@@ -166779,13 +166783,12 @@
         "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": true,
+        "silver_age_banned": false,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false,
-        "silver_age_banned_start": "2026-09-18T00:00:00.000Z"
+        "ll_restricted": false
       },
       "printings": [
         {
@@ -185794,7 +185797,7 @@
         "ll_legal": true,
         "silver_age_legal": false,
         "blitz_living_legend": false,
-        "cc_living_legend": false,
+        "cc_living_legend": true,
         "blitz_banned": false,
         "cc_banned": false,
         "commoner_banned": false,
@@ -185804,7 +185807,8 @@
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "cc_living_legend_start": "2026-10-23T00:00:00.000Z"
       },
       "printings": [
         {
@@ -204684,12 +204688,13 @@
         "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": false,
+        "silver_age_banned": true,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "silver_age_banned_start": "2026-12-07T00:00:00.000Z"
       },
       "printings": [
         {
@@ -204857,12 +204862,13 @@
         "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": false,
+        "silver_age_banned": true,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "silver_age_banned_start": "2026-12-07T00:00:00.000Z"
       },
       "printings": [
         {
@@ -204978,12 +204984,13 @@
         "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": false,
+        "silver_age_banned": true,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "silver_age_banned_start": "2026-12-07T00:00:00.000Z"
       },
       "printings": [
         {
@@ -254243,13 +254250,12 @@
         "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": true,
+        "silver_age_banned": false,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false,
-        "silver_age_banned_start": "2025-10-19T00:00:00.000Z"
+        "ll_restricted": false
       },
       "printings": [
         {
@@ -259236,7 +259242,7 @@
         "ll_legal": true,
         "silver_age_legal": false,
         "blitz_living_legend": false,
-        "cc_living_legend": false,
+        "cc_living_legend": true,
         "blitz_banned": false,
         "cc_banned": false,
         "commoner_banned": false,
@@ -259246,7 +259252,8 @@
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "cc_living_legend_start": "2026-10-23T00:00:00.000Z"
       },
       "printings": [
         {
@@ -282243,7 +282250,7 @@
         "ll_legal": true,
         "silver_age_legal": false,
         "blitz_living_legend": false,
-        "cc_living_legend": false,
+        "cc_living_legend": true,
         "blitz_banned": false,
         "cc_banned": false,
         "commoner_banned": false,
@@ -282253,7 +282260,8 @@
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "cc_living_legend_start": "2026-10-16T00:00:00.000Z"
       },
       "printings": [
         {
@@ -286184,7 +286192,7 @@
         "ll_legal": true,
         "silver_age_legal": true,
         "blitz_living_legend": false,
-        "cc_living_legend": false,
+        "cc_living_legend": true,
         "blitz_banned": false,
         "cc_banned": false,
         "commoner_banned": false,
@@ -286194,7 +286202,8 @@
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "cc_living_legend_start": "2026-10-30T00:00:00.000Z"
       },
       "printings": [
         {
@@ -310063,12 +310072,13 @@
         "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": false,
+        "silver_age_banned": true,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "silver_age_banned_start": "2026-12-07T00:00:00.000Z"
       },
       "printings": [
         {
@@ -328144,13 +328154,12 @@
         "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": true,
+        "silver_age_banned": false,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false,
-        "silver_age_banned_start": "2025-10-19T00:00:00.000Z"
+        "ll_restricted": false
       },
       "printings": [
         {
@@ -339358,7 +339367,7 @@
         "ll_legal": true,
         "silver_age_legal": false,
         "blitz_living_legend": false,
-        "cc_living_legend": false,
+        "cc_living_legend": true,
         "blitz_banned": false,
         "cc_banned": false,
         "commoner_banned": false,
@@ -339368,7 +339377,8 @@
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "cc_living_legend_start": "2026-10-16T00:00:00.000Z"
       },
       "printings": [
         {
@@ -359874,7 +359884,7 @@
         "blitz_living_legend": false,
         "cc_living_legend": false,
         "blitz_banned": false,
-        "cc_banned": true,
+        "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
         "silver_age_banned": false,
@@ -359882,8 +359892,7 @@
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false,
-        "cc_banned_start": "2025-09-01T00:00:00.000Z"
+        "ll_restricted": false
       },
       "printings": [
         {
@@ -360033,7 +360042,7 @@
         "blitz_living_legend": false,
         "cc_living_legend": false,
         "blitz_banned": false,
-        "cc_banned": true,
+        "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
         "silver_age_banned": true,
@@ -360042,7 +360051,6 @@
         "cc_suspended": false,
         "commoner_suspended": false,
         "ll_restricted": false,
-        "cc_banned_start": "2022-01-17T00:00:00.000Z",
         "silver_age_banned_start": "2025-10-19T00:00:00.000Z"
       },
       "printings": [
@@ -360175,17 +360183,15 @@
         "blitz_living_legend": false,
         "cc_living_legend": false,
         "blitz_banned": false,
-        "cc_banned": true,
+        "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": true,
+        "silver_age_banned": false,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false,
-        "cc_banned_start": "2022-01-17T00:00:00.000Z",
-        "silver_age_banned_start": "2025-10-19T00:00:00.000Z"
+        "ll_restricted": false
       },
       "printings": [
         {
@@ -360317,7 +360323,7 @@
         "blitz_living_legend": false,
         "cc_living_legend": false,
         "blitz_banned": false,
-        "cc_banned": true,
+        "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
         "silver_age_banned": true,
@@ -360326,7 +360332,6 @@
         "cc_suspended": false,
         "commoner_suspended": false,
         "ll_restricted": false,
-        "cc_banned_start": "2022-01-17T00:00:00.000Z",
         "silver_age_banned_start": "2025-10-19T00:00:00.000Z"
       },
       "printings": [
@@ -376044,13 +376049,12 @@
         "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": true,
+        "silver_age_banned": false,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false,
-        "silver_age_banned_start": "2026-09-18T00:00:00.000Z"
+        "ll_restricted": false
       },
       "printings": [
         {
@@ -376225,13 +376229,12 @@
         "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": true,
+        "silver_age_banned": false,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false,
-        "silver_age_banned_start": "2026-09-18T00:00:00.000Z"
+        "ll_restricted": false
       },
       "printings": [
         {
@@ -376370,13 +376373,12 @@
         "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": true,
+        "silver_age_banned": false,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false,
-        "silver_age_banned_start": "2026-09-18T00:00:00.000Z"
+        "ll_restricted": false
       },
       "printings": [
         {
@@ -393725,7 +393727,7 @@
         "blitz_living_legend": false,
         "cc_living_legend": false,
         "blitz_banned": false,
-        "cc_banned": true,
+        "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
         "silver_age_banned": true,
@@ -393734,7 +393736,6 @@
         "cc_suspended": false,
         "commoner_suspended": false,
         "ll_restricted": false,
-        "cc_banned_start": "2026-05-29T00:00:00.000Z",
         "silver_age_banned_start": "2026-05-29T00:00:00.000Z"
       },
       "printings": [
@@ -408986,7 +408987,7 @@
         "blitz_living_legend": false,
         "cc_living_legend": false,
         "blitz_banned": false,
-        "cc_banned": false,
+        "cc_banned": true,
         "commoner_banned": false,
         "ll_banned": false,
         "silver_age_banned": false,
@@ -408994,7 +408995,8 @@
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "cc_banned_start": "2026-12-07T00:00:00.000Z"
       },
       "printings": [
         {
@@ -420185,12 +420187,13 @@
         "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": false,
+        "silver_age_banned": true,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "silver_age_banned_start": "2026-12-07T00:00:00.000Z"
       },
       "printings": [
         {
@@ -420307,12 +420310,13 @@
         "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": false,
+        "silver_age_banned": true,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "silver_age_banned_start": "2026-12-07T00:00:00.000Z"
       },
       "printings": [
         {
@@ -437465,7 +437469,7 @@
         "ll_legal": true,
         "silver_age_legal": true,
         "blitz_living_legend": false,
-        "cc_living_legend": false,
+        "cc_living_legend": true,
         "blitz_banned": false,
         "cc_banned": false,
         "commoner_banned": false,
@@ -437475,7 +437479,8 @@
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "cc_living_legend_start": "2026-10-23T00:00:00.000Z"
       },
       "printings": [
         {
@@ -465829,12 +465834,13 @@
         "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": false,
+        "silver_age_banned": true,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "silver_age_banned_start": "2026-12-07T00:00:00.000Z"
       },
       "printings": [
         {
@@ -465914,12 +465920,13 @@
         "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
-        "silver_age_banned": false,
+        "silver_age_banned": true,
         "upf_banned": false,
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "silver_age_banned_start": "2026-12-07T00:00:00.000Z"
       },
       "printings": [
         {
@@ -513613,7 +513620,7 @@
         "ll_legal": true,
         "silver_age_legal": true,
         "blitz_living_legend": false,
-        "cc_living_legend": false,
+        "cc_living_legend": true,
         "blitz_banned": false,
         "cc_banned": false,
         "commoner_banned": false,
@@ -513623,7 +513630,8 @@
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false
+        "ll_restricted": false,
+        "cc_living_legend_start": "2026-10-16T00:00:00.000Z"
       },
       "printings": [
         {
@@ -566809,7 +566817,7 @@
         "ll_legal": true,
         "silver_age_legal": true,
         "blitz_living_legend": false,
-        "cc_living_legend": false,
+        "cc_living_legend": true,
         "blitz_banned": false,
         "cc_banned": true,
         "commoner_banned": false,
@@ -566821,7 +566829,8 @@
         "commoner_suspended": false,
         "ll_restricted": false,
         "cc_banned_start": "2026-05-29T00:00:00.000Z",
-        "silver_age_banned_start": "2026-05-29T00:00:00.000Z"
+        "silver_age_banned_start": "2026-05-29T00:00:00.000Z",
+        "cc_living_legend_start": "2026-10-16T00:00:00.000Z"
       },
       "printings": [
         {
@@ -584163,7 +584172,7 @@
         "blitz_living_legend": false,
         "cc_living_legend": false,
         "blitz_banned": false,
-        "cc_banned": true,
+        "cc_banned": false,
         "commoner_banned": false,
         "ll_banned": false,
         "silver_age_banned": false,
@@ -584171,8 +584180,7 @@
         "blitz_suspended": false,
         "cc_suspended": false,
         "commoner_suspended": false,
-        "ll_restricted": false,
-        "cc_banned_start": "2025-12-15T00:00:00.000Z"
+        "ll_restricted": false
       },
       "printings": [
         {
