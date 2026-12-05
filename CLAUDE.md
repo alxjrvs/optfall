@@ -64,6 +64,7 @@ matters.
 | a design token, or component CSS | `packages/theme/src/tokens.ts` |
 | a search operator | the four-file list below |
 | what a page is | `apps/site/ssg/routes.ts` |
+| a Wrangler file, the deploy, or previews | `docs/DEPLOY.md` |
 
 **`docs/DISCLAIMER.md` is parsed programmatically.**
 `scripts/canonical-disclaimer.ts` extracts its disclaimer blockquote and

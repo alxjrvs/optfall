@@ -1,0 +1,101 @@
+# Fill the card-face bucket with the faces a merge to `main` added.
+#
+# THIS WAS `deploy-cloudflare.yml`, AND THE DEPLOYS ARE GONE FROM IT. Until
+# 2026-12 this file built optfall.com, deployed it and images.optfall.com with
+# `wrangler`, and uploaded a preview per pull request. Cloudflare Workers Builds
+# does all three now, from the repository, with the steps in
+# `scripts/workers-build.sh` and the dashboard settings in `docs/DEPLOY.md`.
+# What stayed is the one job that is not a deploy: copying new card faces into
+# R2, which needs S3 keys that have no business in a Cloudflare build.
+#
+# Its old header argued that "the build runs here rather than on the platform"
+# to keep one build path and one place for path filtering. That reversed: the
+# build path is now Workers Builds, and the path filtering for the two Workers
+# is its build watch paths. This file filters only for itself.
+#
+# IT STILL DOES NOT DEPEND ON THE GATE. There is no `needs:` and no
+# `workflow_run:`; on a push to `main` this runs in PARALLEL with `ci.yml` and
+# with the Workers Builds deploy. What keeps a red pull request off `main` is
+# the ruleset requiring `CI Success`, not anything written here.
+#
+# THE JOB SKIPS RATHER THAN FAILS WITHOUT THE R2 KEYS. A workflow that fails
+# red on every merge for a known, documented, expected reason trains people to
+# ignore a failing check, and the next real failure hides inside the noise.
+#
+# This file is public and contains no secrets, and must never contain one.
+name: Ingest card faces (R2)
+
+on:
+  push:
+    branches: [main]
+    # Faces only change when the corpus does. The script and this file are
+    # listed so that a change to either runs it once on merge.
+    paths:
+      - 'data/**'
+      - 'scripts/ingest-card-images.ts'
+      - '.github/workflows/ingest-faces.yml'
+  # A manual run, for a retry or after the keys are first added.
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  # Never let two ingests race on the bucket, and never cancel one mid-upload:
+  # the script is idempotent, so a queued run simply finds less to do.
+  group: ingest-faces
+  cancel-in-progress: false
+
+jobs:
+  faces:
+    name: card faces (R2)
+    runs-on: ubuntu-latest
+    # Generous for an incremental run, which touches only the faces a sync
+    # added (96 for the Usurp the Shadow Throne completion). An empty bucket
+    # would need far longer than this, and backfilling one is a job for a
+    # person at a terminal, not for a merge.
+    timeout-minutes: 60
+    # PRODUCTION ONLY: this writes to the live bucket, and a pull request has
+    # nowhere separate to put licensed art. Push and manual runs only.
+    #
+    # WHY IT RUNS ON MERGE. Until this job existed, every corpus sync shipped
+    # pages for faces the bucket did not have yet, and they showed NO IMAGE
+    # until someone remembered to run the ingest by hand. The path filter above
+    # triggers on `data/**`, so the merge that brings new cards in also fills
+    # their faces.
+    #
+    # It runs beside the site deploy rather than before it. For the minute or
+    # two it takes, the new pages render NO IMAGE, which is the state they
+    # would be in anyway, and making the site deploy wait on LSS's CDN would
+    # let a slow upstream hold back a legality fix.
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up
+        uses: ./.github/actions/setup
+        with:
+          install: "true"
+
+      # The script is idempotent: it lists the bucket once and skips every key
+      # already there, so a merge that added no faces costs one LIST and exits.
+      # It fails the job on a key clash or on transient failures above 2%, and
+      # never on upstream's own 403s. See its docblock.
+      #
+      # R2's S3 API needs its own access key pair. The values are passed
+      # through the environment and the script never prints them.
+      - name: Ingest new faces
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          set -euo pipefail
+          if [ -z "${CLOUDFLARE_ACCOUNT_ID:-}" ] \
+            || [ -z "${R2_ACCESS_KEY_ID:-}" ] \
+            || [ -z "${R2_SECRET_ACCESS_KEY:-}" ]; then
+            echo "::notice::R2 keys are not set — skipping the face ingest."
+            echo "Add CLOUDFLARE_ACCOUNT_ID, R2_ACCESS_KEY_ID and R2_SECRET_ACCESS_KEY to enable it."
+            exit 0
+          fi
+          bun scripts/ingest-card-images.ts

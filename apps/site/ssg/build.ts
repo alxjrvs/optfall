@@ -46,6 +46,7 @@ import { generatedAssets } from "./assets";
 import { canonicalFor } from "./document";
 import {
   headersFor,
+  isPreviewBuild,
   renderHeaders,
   renderRedirects,
   tokensPathFor,
@@ -467,12 +468,16 @@ async function main(): Promise<void> {
    * from the filename, which is a test that fails in both directions — see the
    * note above `IMMUTABLE`.
    *
-   * `OPTFALL_PREVIEW` is set by the deploy workflow on a pull request and by
-   * nothing else. It adds `X-Robots-Tag: noindex` to the wildcard rule so a
+   * A PREVIEW BUILD adds `X-Robots-Tag: noindex` to the wildcard rule so a
    * preview host cannot be indexed alongside production — see `headersFor`,
    * which also records why this is a merge rather than an extra rule.
+   * `isPreviewBuild` decides which this is: `OPTFALL_PREVIEW=1` by hand, or a
+   * Workers Builds run on a branch other than production. (This said the
+   * GitHub Actions deploy workflow set `OPTFALL_PREVIEW` on a pull request;
+   * that workflow was retired when deploys moved to Workers Builds, which
+   * sets no such variable — see `docs/DEPLOY.md`.)
    */
-  const preview = process.env["OPTFALL_PREVIEW"] === "1";
+  const preview = isPreviewBuild(process.env);
   /* DEDUPED, AND THE DUPLICATE IS REAL RATHER THAN THEORETICAL. `assets.styles`
      comes from `entries.flatMap` over the Vite manifest, and two entries list
      the same `SearchField` stylesheet — which is also why it WAS linked twice

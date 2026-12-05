@@ -11,6 +11,7 @@
     "url": "git+https://github.com/alxjrvs/optfall.git"
   },
   "author": "alxjrvs",
+  "packageManager": "bun@1.4.5",
   "workspaces": [
     "packages/*",
     "apps/*"
