@@ -47,8 +47,9 @@
  *
  * A resolved secret that reaches stdout is a secret in a transcript.
  *
- * IT ALSO RUNS ON EVERY PRODUCTION DEPLOY that touches `data/`: the `faces` job
- * in `.github/workflows/deploy-cloudflare.yml`, which skips until the three
+ * IT ALSO RUNS ON EVERY MERGE that touches `data/`: the `faces` job in
+ * `.github/workflows/ingest-faces.yml` (formerly `deploy-cloudflare.yml`,
+ * before deploys moved to Workers Builds), which skips until the three
  * variables above exist as repository secrets. Run it by hand to backfill an
  * empty bucket, or to retry what a deploy reported as unavailable.
  */
@@ -225,7 +226,7 @@ function facesFrom(corpus: Corpus): {
  *
  * THIS IS HOW THE DAILY SPOILERS JOB GETS ITS FACES. That job's pull request
  * changes `data/spoilers/`, its merge is a push under `data/**`, and the push
- * runs this script in `deploy-cloudflare.yml`'s `faces` job. So a card
+ * runs this script in `ingest-faces.yml`'s `faces` job. So a card
  * revealed today has its face on our host minutes after its text lands, with
  * no second job and no second set of R2 credentials.
  */

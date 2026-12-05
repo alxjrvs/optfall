@@ -29,6 +29,8 @@ import { BreadcrumbData } from "./components/BreadcrumbData";
 import {
   HEADERS,
   headersFor,
+  isPreviewBuild,
+  PRODUCTION_BRANCH,
   REDIRECTS,
   renderHeaders,
   renderRedirects,
@@ -3132,6 +3134,31 @@ describe("_headers and _redirects say what the host is told", () => {
         "Content-Type"
       ],
     ).toBe("application/manifest+json");
+  });
+
+  test("only a positive signal makes a build a preview", () => {
+    /*
+     * Workers Builds runs the same build command for production and previews
+     * here (`docs/DEPLOY.md`), so the branch it injects is the only thing
+     * that tells them apart. Every
+     * case that is not clearly a preview must build production: a production
+     * build misread as a preview would noindex optfall.com.
+     */
+    expect(isPreviewBuild({})).toBe(false);
+    expect(isPreviewBuild({ OPTFALL_PREVIEW: "0" })).toBe(false);
+    expect(isPreviewBuild({ OPTFALL_PREVIEW: "1" })).toBe(true);
+    expect(
+      isPreviewBuild({ WORKERS_CI: "1", WORKERS_CI_BRANCH: PRODUCTION_BRANCH }),
+    ).toBe(false);
+    expect(
+      isPreviewBuild({ WORKERS_CI: "1", WORKERS_CI_BRANCH: "spoilers/update" }),
+    ).toBe(true);
+    /* No branch, or a branch outside Workers Builds, is not evidence. */
+    expect(isPreviewBuild({ WORKERS_CI: "1" })).toBe(false);
+    expect(isPreviewBuild({ WORKERS_CI: "1", WORKERS_CI_BRANCH: "" })).toBe(
+      false,
+    );
+    expect(isPreviewBuild({ WORKERS_CI_BRANCH: "feature" })).toBe(false);
   });
 
   test("production is never noindexed, which is the other half of that", () => {

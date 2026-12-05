@@ -31,7 +31,7 @@
   // that does not rely on a crawler agreeing with us.
   "workers_dev": false,
   // AND PREVIEW URLS MUST THEN BE TURNED BACK ON EXPLICITLY, or the line above
-  // silently deletes PR previews — which `deploy-cloudflare.yml` calls
+  // silently deletes PR previews — which this project calls
   // load-bearing on this project specifically, because a legality bug is
   // visible in a preview and invisible in a diff.
   //
@@ -46,9 +46,21 @@
   //
   // These are different hosts doing different jobs: `<name>.workers.dev` is a
   // second permanent copy of the whole site with no `X-Robots-Tag`, and a
-  // preview URL is a per-PR build the deploy step already noindexes via
-  // `OPTFALL_PREVIEW`. Killing the first must not kill the second.
+  // preview URL is a per-branch build that is noindexed twice over — the build
+  // merges `noindex` into `_headers` (`isPreviewBuild` in `ssg/hostConfig.ts`),
+  // and Cloudflare adds `X-Robots-Tag: noindex` to every `workers.dev` Preview
+  // URL itself. (This said "the deploy step already noindexes via
+  // `OPTFALL_PREVIEW`" while GitHub Actions deployed; Workers Builds does now,
+  // and sets no such variable — see `docs/DEPLOY.md`.) Killing the first must
+  // not kill the second.
   "preview_urls": true,
+  // WORKER PREVIEWS, WHICH WORKERS BUILDS CREATES FOR EVERY NON-PRODUCTION
+  // BRANCH with `wrangler preview`. Cloudflare requires this block before a
+  // Preview can exist, and it is EMPTY BECAUSE THIS WORKER HAS NOTHING TO
+  // ISOLATE: no bindings, no variables, no secrets — a preview is the same
+  // static files from a different commit. If a binding is ever added above,
+  // a Preview does NOT inherit it; decide here what a Preview points at.
+  "previews": {},
   // Only matters once a Worker script exists, which today it does not. Set
   // anyway so that adding one later does not silently pick up whatever runtime
   // baseline happens to be current on that day.

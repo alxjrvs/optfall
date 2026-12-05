@@ -282,6 +282,40 @@ export function renderRedirects(
 }
 
 /**
+ * The branch Workers Builds deploys to production. It is a dashboard setting
+ * (Settings > Builds > Branch control), not something this repository can
+ * read, so it is spelled here and `docs/DEPLOY.md` says to keep the two equal.
+ */
+export const PRODUCTION_BRANCH = "main";
+
+/**
+ * Whether this build is a preview, decided from the environment it runs in.
+ *
+ * TWO WAYS IN, BECAUSE THERE ARE TWO WAYS TO BUILD. `OPTFALL_PREVIEW=1` is the
+ * explicit switch, kept for a person or a workflow that wants a preview build
+ * by hand. Workers Builds sets no such variable. It can hold separate build
+ * commands for production and previews, but `docs/DEPLOY.md` gives both the
+ * SAME one on purpose — one build path — and Workers Builds injects
+ * `WORKERS_CI=1` and `WORKERS_CI_BRANCH` into it, so a Workers Builds run on
+ * any branch other than `PRODUCTION_BRANCH` is a preview.
+ *
+ * THE DEFAULT IS PRODUCTION, AND THAT IS THE SAFER WAY TO BE WRONG HERE. A
+ * production build misread as a preview would ship `noindex` on optfall.com
+ * and quietly take the site out of search. A preview misread as production
+ * loses only this build's copy of the header: Cloudflare already adds
+ * `X-Robots-Tag: noindex` to every `workers.dev` Preview URL by itself. So
+ * anything short of a positive signal builds production.
+ */
+export function isPreviewBuild(
+  env: Readonly<Record<string, string | undefined>>,
+): boolean {
+  if (env["OPTFALL_PREVIEW"] === "1") return true;
+  if (env["WORKERS_CI"] !== "1") return false;
+  const branch = env["WORKERS_CI_BRANCH"];
+  return branch !== undefined && branch !== "" && branch !== PRODUCTION_BRANCH;
+}
+
+/**
  * The header rules for one build: the standing set, plus `noindex` everywhere
  * when this build is a preview rather than production.
  *

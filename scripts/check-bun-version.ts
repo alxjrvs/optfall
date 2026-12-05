@@ -15,11 +15,18 @@
  * on 1.3.10 while a production site built on 1.3.14, which is the precise shape
  * of "the gate was green for a build nobody shipped".
  *
- * THE TWO HOST SURFACES THAT USED TO BE HERE ARE GONE, and that is a real
+ * ~~THE TWO HOST SURFACES THAT USED TO BE HERE ARE GONE, and that is a real
  * reduction rather than a gap: the build ran on an image that took its Bun from
  * a hand-maintained `BUN_VERSION` variable and read no version file. It now runs
  * in CI, where every step reads `.bun-version` directly, so there is nothing
- * left to drift.
+ * left to drift.~~
+ *
+ * A HOST SURFACE IS BACK, and it is a checked one this time. Deploys moved to
+ * Cloudflare Workers Builds (2026-12, `docs/DEPLOY.md`), which builds on an
+ * image again. Its Bun comes from `packageManager` in the root `package.json`
+ * — a field in the repository rather than a variable in a dashboard — so it is
+ * compared below like every other surface, and `scripts/workers-build.sh`
+ * refuses to build on any other Bun.
  *
  * So: `.bun-version` is read, every other surface is compared against it, and
  * this fails naming the ones that disagree.
@@ -54,6 +61,7 @@ if (!/^\d+\.\d+\.\d+$/.test(expected)) {
 }
 
 const rootPkg = JSON.parse(read("package.json")) as {
+  packageManager?: string;
   engines?: Record<string, string>;
   devDependencies?: Record<string, string>;
 };
@@ -78,6 +86,14 @@ const surfaces: Surface[] = [
     actual: rootPkg.devDependencies?.["@types/bun"],
     expected,
   },
+  {
+    // How Workers Builds chooses the Bun it deploys with. Exact, because
+    // Cloudflare's build image refuses a range here, and because this is the
+    // one surface that decides what production is built on.
+    label: "package.json packageManager",
+    actual: rootPkg.packageManager,
+    expected: `bun@${expected}`,
+  },
 ];
 
 const drifted = surfaces.filter((s) => s.actual !== s.expected);
@@ -91,15 +107,16 @@ const drifted = surfaces.filter((s) => s.actual !== s.expected);
  * version in the workflow is the exact state this change removed.
  */
 const workflow = read(".github/workflows/ci.yml");
-const deployWorkflow = read(".github/workflows/deploy-cloudflare.yml");
+const facesWorkflow = read(".github/workflows/ingest-faces.yml");
 const setupAction = read(".github/actions/setup/action.yml");
 
 /*
   THE PIN MOVED INTO A COMPOSITE ACTION, SO THIS FOLLOWS IT — and then asserts
   the move was total.
 
-  `ci.yml` and `deploy-cloudflare.yml` used to carry ten and two copies of the
-  setup-bun step respectively; they now call `.github/actions/setup`. Scanning
+  `ci.yml` and `deploy-cloudflare.yml` (now `ingest-faces.yml`, deploys having
+  moved to Workers Builds) used to carry ten and two copies of the setup-bun
+  step respectively; they now call `.github/actions/setup`. Scanning
   only `ci.yml`, as this did, would find zero setup-bun steps and report that
   the workflow had stopped reading `.bun-version` at all.
 
@@ -118,13 +135,13 @@ const fromFile =
 const strayWorkflows = (
   [
     [".github/workflows/ci.yml", workflow],
-    [".github/workflows/deploy-cloudflare.yml", deployWorkflow],
+    [".github/workflows/ingest-faces.yml", facesWorkflow],
   ] as const
 ).filter(([, text]) => /uses:[ \t]*oven-sh\/setup-bun@/.test(text));
 // `[ \t]` rather than `\s`, deliberately: `\s` crosses newlines, so the job
 // named `bun-version:` below matched as a hardcoded pin whose "value" was the
 // `name:` on the next line.
-const hardcoded = [workflow, deployWorkflow, setupAction].flatMap(
+const hardcoded = [workflow, facesWorkflow, setupAction].flatMap(
   (text) => text.match(/^[ \t]*bun-version:[ \t]*\S+/gm) ?? [],
 );
 
