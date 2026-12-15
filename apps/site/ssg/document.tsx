@@ -23,6 +23,7 @@ import { OrnamentalRule } from "optfall-components/react";
 import { CORPUS } from "../src/lib/cards";
 import { LSS_DISCLAIMER } from "../src/lib/compliance";
 import { THEME_COLOUR } from "./assets";
+import { JrvsStamp } from "./JrvsStamp";
 import { SiteHeader } from "./SiteHeader";
 import type { PageResult } from "./types";
 import { SERVICE_WORKER_REGISTRATION } from "./inlineScripts";
@@ -335,6 +336,11 @@ export function Document({
               <a href="https://alxjrvs.com/" rel="author">
                 By Alex Jarvis
               </a>
+              {/*
+                LAST IN THE ROW, after the byline it vouches for: the stamp
+                every one of the author's sites ends on.
+              */}
+              <JrvsStamp />
             </nav>
 
             {/*

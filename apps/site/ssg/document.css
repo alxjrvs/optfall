@@ -327,6 +327,21 @@ strong {
   color: var(--of-color-link);
 }
 
+/*
+  THE JRVS.WORKS STAMP, as tall as the links' line so it adds no height to the
+  row, and in their muted ink so it signs the page rather than competing with
+  it. Its width falls out of the drawing's own proportions.
+*/
+.site-footer__links .jrvs-stamp {
+  display: inline-flex;
+  align-items: center;
+}
+
+.site-footer__links .jrvs-stamp svg {
+  block-size: var(--of-space-looser);
+  inline-size: auto;
+}
+
 .site-footer .legal {
   margin: 0;
   font-size: var(--of-type-size-legal);
