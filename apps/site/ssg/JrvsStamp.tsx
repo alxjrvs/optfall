@@ -6,7 +6,7 @@
  * content security policy (`hostConfig.ts`) allows images from this origin and
  * the face host only, and an `<img>` could not take `currentColor`, so the
  * stamp would ignore the footer's ink in the dark theme. The paths are
- * jrvs.works' own (`jrvs-works/jrvs.works`, `site/jrvs-stamp.svg`), copied
+ * jrvs.works' own (`alxjrvs/jrvs.works`, `site/jrvs-stamp.svg`), copied
  * verbatim: never redraw the mark in type.
  */
 
